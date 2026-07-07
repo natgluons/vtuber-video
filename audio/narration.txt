@@ -1,0 +1,21 @@
+Retries sound innocent. Request failed? Just try again.
+
+But at scale, that can accidentally DDoS your own backend.
+
+Imagine one thousand clients all calling the same service. The service slows down for a moment, so requests start timing out.
+
+Now every client retries. And because they all timed out around the same time, they also retry around the same time.
+
+The backend gets hit by the original traffic plus the retry traffic. If those retries fail too, the next wave gets even bigger.
+
+That is the nasty part. Retries can turn a small failure into a system-wide traffic amplifier.
+
+The fix is not never retry. It is retry carefully.
+
+Use reasonable timeouts, exponential backoff, and jitter.
+
+Backoff means waiting longer between attempts. Jitter means adding randomness so clients do not all retry in sync.
+
+Retries are medicine. But without the right dose, they become poison.
+
+Add backoff. Add jitter. Do not let your clients form a synchronized panic orchestra.

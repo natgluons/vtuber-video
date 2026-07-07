@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+
+models/
+output/
+
+audio/*.wav
+audio/*.aiff
+audio/voice_prompt.wav
+audio/segments/
+
+WhatsApp Audio 2026-07-07 at 09.48.22.mpeg
