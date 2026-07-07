@@ -6,8 +6,10 @@ import sys
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parent
-SCENE_FILE = ROOT / "retries_ddos_video.py"
+SCRIPT_PATH = Path(__file__).resolve()
+SCRIPT_DIR = SCRIPT_PATH.parent
+ROOT = SCRIPT_DIR.parent
+SCENE_FILE = SCRIPT_DIR / "video1_retries_ddos_video.py"
 SCENE_NAME = "RetryStormVideo"
 TITLE = "Why retries can accidentally DDoS your own system"
 MEDIA_DIR = ROOT / "output" / "manim_media"

@@ -10,7 +10,9 @@ from manim import *
 
 
 TITLE = "Why retries can accidentally DDoS your own system"
-ROOT = Path(__file__).resolve().parent
+SCRIPT_PATH = Path(__file__).resolve()
+SCRIPT_DIR = SCRIPT_PATH.parent
+ROOT = SCRIPT_DIR.parent
 OUTPUT_DIR = ROOT / "output"
 AUDIO_DIR = ROOT / "audio"
 TEMP_AUDIO_DIR = AUDIO_DIR / "segments"
@@ -19,17 +21,18 @@ MEDIA_DIR = OUTPUT_DIR / "manim_media"
 VOICE_NAME = "Daniel"
 VOICE_RATE_WPM = "210"
 SILENCE_SECONDS = 0.14
-WHATSAPP_REFERENCE = ROOT / "WhatsApp Audio 2026-07-07 at 09.48.22.mpeg"
+SAMPLE_VOICE_REFERENCE = ROOT / "sample_voice.mpeg"
 VOICE_PROMPT_WAV = AUDIO_DIR / "voice_prompt.wav"
 LOCAL_CHATTERBOX_TURBO = ROOT / "models" / "chatterbox-turbo"
 
 LANDSCAPE_RESOLUTION = "854,480"
 PORTRAIT_RESOLUTION = "480,854"
 
-LANDSCAPE_RAW = OUTPUT_DIR / f"{TITLE} landscape raw.mp4"
-PORTRAIT_RAW = OUTPUT_DIR / f"{TITLE} portrait raw.mp4"
-LANDSCAPE_FINAL = OUTPUT_DIR / f"{TITLE} landscape.mp4"
-PORTRAIT_FINAL = OUTPUT_DIR / f"{TITLE} portrait.mp4"
+VIDEO_SLUG = "video1_retries_ddos_video"
+LANDSCAPE_RAW = OUTPUT_DIR / f"{VIDEO_SLUG}_landscape_raw.mp4"
+PORTRAIT_RAW = OUTPUT_DIR / f"{VIDEO_SLUG}_potrait_raw.mp4"
+LANDSCAPE_FINAL = OUTPUT_DIR / f"{VIDEO_SLUG}_landscape.mp4"
+PORTRAIT_FINAL = OUTPUT_DIR / f"{VIDEO_SLUG}_potrait.mp4"
 NARRATION_WAV = AUDIO_DIR / "narration.wav"
 CAPTIONS_SRT = AUDIO_DIR / "narration.srt"
 WHISPER_MODEL = "base"
@@ -185,14 +188,14 @@ def transcribe_audio_to_captions(audio_path: Path) -> list[tuple[float, float, s
 
 def prepare_reference_audio() -> None:
     ensure_tool("ffmpeg")
-    if not WHATSAPP_REFERENCE.exists():
-        raise SystemExit(f"Missing reference audio: {WHATSAPP_REFERENCE}")
+    if not SAMPLE_VOICE_REFERENCE.exists():
+        raise SystemExit(f"Missing reference audio: {SAMPLE_VOICE_REFERENCE}")
     run(
         [
             "ffmpeg",
             "-y",
             "-i",
-            str(WHATSAPP_REFERENCE),
+            str(SAMPLE_VOICE_REFERENCE),
             "-ar",
             "24000",
             "-ac",
@@ -357,7 +360,7 @@ def render_scene(scene_name: str, resolution: str, output_path: Path) -> None:
             str(MEDIA_DIR),
             "-o",
             output_path.name,
-            str(ROOT / "retries_ddos_video.py"),
+            str(ROOT / "script" / "video1_retries_ddos_video.py"),
             scene_name,
         ]
     )
@@ -669,5 +672,5 @@ if __name__ == "__main__":
         rebuild_captions_only()
     else:
         print("Usage:")
-        print("  .venv/bin/python retries_ddos_video.py --build")
-        print("  .venv/bin/python retries_ddos_video.py --captions-only")
+        print("  .venv/bin/python script/video1_retries_ddos_video.py --build")
+        print("  .venv/bin/python script/video1_retries_ddos_video.py --captions-only")
