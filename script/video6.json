@@ -1,0 +1,131 @@
+{
+  "video_id": "video6",
+  "slug": "gradient_boosting",
+  "title": "Gradient Boosting Explained With House Prices",
+  "output_py": "video6_gradient_boosting.py",
+  "output_video": "video6_gradient_boosting.mp4",
+  "channel_name": "Explain This Paper",
+  "background": "dark",
+  "pixel_width": 1080,
+  "pixel_height": 1920,
+  "frame_width": 9,
+  "frame_height": 16,
+  "frame_rate": 60,
+  "caption_style": {
+    "enabled": true,
+    "position": "bottom_center",
+    "font_size": 34,
+    "max_lines": 2
+  },
+  "reference": {
+    "title": "Greedy Function Approximation: A Gradient Boosting Machine",
+    "authors": "Jerome H. Friedman",
+    "doi": "10.1214/aos/1013203451",
+    "source": "projecteuclid.org"
+  },
+  "voiceover": [
+    {
+      "id": "V01",
+      "text": "Imagine you're trying to predict the price of a house. Your first guess probably won't be perfect, but what if you could keep correcting your mistakes?",
+      "duration": 8,
+      "visuals": [
+        {
+          "type": "house_prediction_error",
+          "predicted": "$350k",
+          "actual": "$420k"
+        }
+      ]
+    },
+    {
+      "id": "V02",
+      "text": "Gradient Boosting starts with one simple decision tree. It makes an initial prediction, then measures how far away that prediction is from the real answer.",
+      "duration": 10,
+      "visuals": [
+        {
+          "type": "single_tree_error",
+          "prediction": "$350k",
+          "error": "-$70k"
+        }
+      ]
+    },
+    {
+      "id": "V03",
+      "text": "Instead of building lots of independent trees, the next tree focuses only on correcting that error.",
+      "duration": 10,
+      "visuals": [
+        {
+          "type": "error_correction_tree",
+          "error": "-$70k",
+          "correction": "+$45k",
+          "new_prediction": "$395k"
+        }
+      ]
+    },
+    {
+      "id": "V04",
+      "text": "A third tree corrects the remaining mistake. Then another tree fixes what's left after that.",
+      "duration": 10,
+      "visuals": [
+        {
+          "type": "boosting_chain",
+          "steps": [
+            {
+              "tree": "Tree 1",
+              "value": "$350k"
+            },
+            {
+              "tree": "Tree 2",
+              "value": "+$45k"
+            },
+            {
+              "tree": "Tree 3",
+              "value": "+$18k"
+            },
+            {
+              "tree": "Tree 4",
+              "value": "+$6k"
+            }
+          ],
+          "final": "$419k"
+        }
+      ]
+    },
+    {
+      "id": "V05",
+      "text": "Each new tree learns from the mistakes made by all the previous trees. Little by little, the prediction becomes more accurate.",
+      "duration": 9,
+      "visuals": [
+        {
+          "type": "prediction_converges",
+          "values": [
+            "$350k",
+            "$395k",
+            "$413k",
+            "$419k",
+            "$420k"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V06",
+      "text": "That's the biggest difference from Random Forest. Random Forest builds many trees independently and averages them. Gradient Boosting builds trees one after another, with every new tree correcting the errors of the previous ones.",
+      "duration": 13,
+      "visuals": [
+        {
+          "type": "random_forest_vs_boosting"
+        }
+      ]
+    },
+    {
+      "id": "V07",
+      "text": "If you'd like to explore the research yourself, read more at projecteuclid.org. The full paper is linked in the description.",
+      "duration": 7,
+      "visuals": [
+        {
+          "type": "reference_card"
+        }
+      ]
+    }
+  ]
+}

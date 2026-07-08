@@ -1,171 +1,39 @@
 1
-00:00:00,000 --> 00:00:01,340
-I just read this AWS
+00:00:00,000 --> 00:00:01,860
+Timeouts define when waiting stops
 
 2
-00:00:01,420 --> 00:00:02,700
-Builders Library post and the most
+00:00:01,860 --> 00:00:03,520
+and failure handling begins.
 
 3
-00:00:02,700 --> 00:00:04,060
-surprising part was about retries.
+00:00:04,020 --> 00:00:05,400
+If the timeout is too high,
 
 4
-00:00:04,520 --> 00:00:05,700
-Because retries sound harmless,
+00:00:05,860 --> 00:00:07,820
+resources stay stuck for too long.
 
 5
-00:00:05,840 --> 00:00:05,960
-right?
+00:00:08,320 --> 00:00:09,780
+If the timeout is too low,
 
 6
-00:00:06,480 --> 00:00:07,020
-Request failed.
+00:00:10,120 --> 00:00:11,840
+normal requests can fail and trigger
 
 7
-00:00:07,300 --> 00:00:07,760
-Just try again.
+00:00:11,840 --> 00:00:12,400
+retries.
 
 8
-00:00:08,200 --> 00:00:08,720
-But at scale,
+00:00:12,920 --> 00:00:14,920
+Start with latency percentiles
 
 9
-00:00:09,000 --> 00:00:10,340
-that can accidentally DDoS your own
+00:00:14,920 --> 00:00:16,760
+and choose a false time-mod
 
 10
-00:00:10,340 --> 00:00:10,640
-backend.
-
-11
-00:00:11,060 --> 00:00:12,400
-Imagine a thousand clients all calling
-
-12
-00:00:12,400 --> 00:00:13,080
-the same service.
-
-13
-00:00:13,560 --> 00:00:14,700
-The service slows down for a
-
-14
-00:00:14,700 --> 00:00:16,600
-moment and suddenly requests start timing
-
-15
-00:00:16,600 --> 00:00:16,840
-out.
-
-16
-00:00:17,280 --> 00:00:18,400
-Now every client retries.
-
-17
-00:00:18,820 --> 00:00:19,820
-And because they all timed out
-
-18
-00:00:19,820 --> 00:00:20,680
-at almost the same moment,
-
-19
-00:00:21,020 --> 00:00:22,260
-they also retry at almost the
-
-20
-00:00:22,260 --> 00:00:22,760
-same moment.
-
-21
-00:00:23,140 --> 00:00:24,100
-So the backend gets hit
-
-22
-00:00:24,100 --> 00:00:25,400
-by the original traffic plus the
-
-23
-00:00:25,400 --> 00:00:25,940
-retry traffic.
-
-24
-00:00:26,200 --> 00:00:27,500
-If those retries fail too,
-
-25
-00:00:27,720 --> 00:00:28,820
-the next wave gets even bigger.
-
-26
-00:00:28,820 --> 00:00:30,140
-That is the nasty part.
-
-27
-00:00:30,600 --> 00:00:31,800
-Retries can turn a small failure
-
-28
-00:00:31,800 --> 00:00:32,760
-into a traffic amplifier.
-
-29
-00:00:33,240 --> 00:00:34,420
-The fix is not never retry.
-
-30
-00:00:34,820 --> 00:00:36,600
-It is retry carefully with reasonable
-
-31
-00:00:36,600 --> 00:00:37,060
-timeouts,
-
-32
-00:00:37,300 --> 00:00:38,580
-exponential backoff and jitter.
-
-33
-00:00:39,080 --> 00:00:40,260
-Back-off means waiting longer between
-
-34
-00:00:40,260 --> 00:00:40,520
-attempts.
-
-35
-00:00:41,240 --> 00:00:42,840
-Jitter means adding randomness so clients
-
-36
-00:00:42,840 --> 00:00:44,100
-do not all retry in sync.
-
-37
-00:00:44,600 --> 00:00:45,300
-Retries are medicine,
-
-38
-00:00:45,640 --> 00:00:46,600
-but without the right dose they
-
-39
-00:00:46,600 --> 00:00:47,140
-become poison.
-
-40
-00:00:47,620 --> 00:00:48,120
-Add backoff.
-
-41
-00:00:48,500 --> 00:00:48,880
-Add jitter.
-
-42
-00:00:49,340 --> 00:00:50,220
-Do not let your clients form
-
-43
-00:00:50,220 --> 00:00:51,380
-a synchronized panic orchestra.
+00:00:16,760 --> 00:00:17,740
+rate you can tolerate.

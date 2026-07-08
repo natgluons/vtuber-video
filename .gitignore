@@ -1,14 +1,24 @@
 .DS_Store
 .venv/
 __pycache__/
+*/__pycache__/
 *.pyc
 
 models/
+media/
 output/
 
 audio/*.wav
 audio/*.aiff
+audio/*.caf
+audio/*.txt
+audio/*.srt
 audio/voice_prompt.wav
+audio/*_voice_prompt.wav
 audio/segments/
+audio/*_segments/
+audio/json_segments/
+audio/*_narration.wav
+audio/*.concat.txt
 
 sample_voice.mpeg

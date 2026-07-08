@@ -1,9 +1,15 @@
 # Video Workflow
 
+## How to run
+source /Users/nny124/manim-video/.venv/bin/activate
+python generate_manim_from_json.py video7.json
+
 ## Folder Layout
 
 - `script/helper_render_with_audio.py`
   Shared helper script for reusable render/audio flow.
+- `script/video_template_test.py`
+  Reusable paste-text template for new videos.
 - `script/`
   Stores one Python file per video.
 - `audio/`
@@ -47,7 +53,48 @@ Each file in `script/` is self-contained for that video and should define:
 
 ## Standard Workflow
 
-1. Copy the latest video script template into a new numbered file.
+1. Copy `script/video_template_longform.py` into a new numbered file.
+2. Rename the file using the next video number and topic slug.
+3. Update:
+   - `TITLE`
+   - `VIDEO_SLUG`
+   - `RAW_SCRIPT_TEXT`
+4. Build the video:
+
+```bash
+.venv/bin/python script/video3_my_topic.py --build
+```
+
+5. If only captions need to be regenerated:
+
+```bash
+.venv/bin/python script/video3_my_topic.py --captions-only
+```
+
+## Template Workflow
+
+For the fastest path, start from `script/video_template_longform.py`.
+
+You only need to edit:
+
+- `TITLE`
+- `VIDEO_SLUG`
+- `RAW_SCRIPT_TEXT`
+
+The template will automatically:
+
+- clean metadata lines like `=== HEADER ===` and `File name: ...`
+- split the pasted text into narration chunks
+- generate cloned-voice narration from `sample_voice.mpeg`
+- render landscape and portrait variants
+- transcribe the final audio into captions
+- burn captions into the final MP4 files
+
+## Hand-Crafted Workflow
+
+If you want custom visuals for a specific topic:
+
+1. Copy the latest numbered video file into a new numbered file.
 2. Rename the file using the next video number and topic slug.
 3. Update:
    - `TITLE`
