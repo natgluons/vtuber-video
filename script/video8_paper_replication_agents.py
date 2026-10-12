@@ -10,7 +10,7 @@ from typing import Any, Dict, List
 
 from manim import *
 
-DATA = json.loads('{"video_id": "video6", "slug": "gradient_boosting", "title": "Gradient Boosting Explained With House Prices", "output_py": "video6_gradient_boosting.py", "output_video": "video6_gradient_boosting.mp4", "channel_name": "Explain This Paper", "background": "dark", "pixel_width": 1080, "pixel_height": 1920, "frame_width": 9, "frame_height": 16, "frame_rate": 60, "caption_style": {"enabled": true, "position": "bottom_center", "font_size": 34, "max_lines": 2}, "reference": {"title": "Greedy Function Approximation: A Gradient Boosting Machine", "authors": "Jerome H. Friedman", "doi": "10.1214/aos/1013203451", "source": "projecteuclid.org"}, "voiceover": [{"id": "V01", "text": "Imagine you\'re trying to predict the price of a house. Your first guess probably won\'t be perfect, but what if you could keep correcting your mistakes?", "duration": 9.26, "visuals": [{"type": "house_prediction_error", "predicted": "$350k", "actual": "$420k"}], "audio_file": "/Users/nny124/manim-video/audio/json_segments/video6_gradient_boosting/segment_01.wav"}, {"id": "V02", "text": "Gradient Boosting starts with one simple decision tree. It makes an initial prediction, then measures how far away that prediction is from the real answer.", "duration": 10.0, "visuals": [{"type": "single_tree_error", "prediction": "$350k", "error": "-$70k"}], "audio_file": "/Users/nny124/manim-video/audio/json_segments/video6_gradient_boosting/segment_02.wav"}, {"id": "V03", "text": "Instead of building lots of independent trees, the next tree focuses only on correcting that error.", "duration": 10.0, "visuals": [{"type": "error_correction_tree", "error": "-$70k", "correction": "+$45k", "new_prediction": "$395k"}], "audio_file": "/Users/nny124/manim-video/audio/json_segments/video6_gradient_boosting/segment_03.wav"}, {"id": "V04", "text": "A third tree corrects the remaining mistake. Then another tree fixes what\'s left after that.", "duration": 10.0, "visuals": [{"type": "boosting_chain", "steps": [{"tree": "Tree 1", "value": "$350k"}, {"tree": "Tree 2", "value": "+$45k"}, {"tree": "Tree 3", "value": "+$18k"}, {"tree": "Tree 4", "value": "+$6k"}], "final": "$419k"}], "audio_file": "/Users/nny124/manim-video/audio/json_segments/video6_gradient_boosting/segment_04.wav"}, {"id": "V05", "text": "Each new tree learns from the mistakes made by all the previous trees. Little by little, the prediction becomes more accurate.", "duration": 9.0, "visuals": [{"type": "prediction_converges", "values": ["$350k", "$395k", "$413k", "$419k", "$420k"]}], "audio_file": "/Users/nny124/manim-video/audio/json_segments/video6_gradient_boosting/segment_05.wav"}, {"id": "V06", "text": "That\'s the biggest difference from Random Forest. Random Forest builds many trees independently and averages them. Gradient Boosting builds trees one after another, with every new tree correcting the errors of the previous ones.", "duration": 13.94, "visuals": [{"type": "random_forest_vs_boosting"}], "audio_file": "/Users/nny124/manim-video/audio/json_segments/video6_gradient_boosting/segment_06.wav"}, {"id": "V07", "text": "If you\'d like to explore the research yourself, read more at projecteuclid.org. The full paper is linked in the description. Click subscribe to follow Explain This Paper for more simple machine learning breakdowns.", "duration": 13.18, "visuals": [{"type": "reference_card", "show_subscribe": true, "subscribe_button_label": "Subscribe", "subscribe_text": "Click subscribe to follow Explain This Paper for more simple machine learning breakdowns."}], "audio_file": "/Users/nny124/manim-video/audio/json_segments/video6_gradient_boosting/segment_07.wav"}], "subscribe_cta": {"enabled": true, "text": "Click subscribe to follow Explain This Paper for more simple machine learning breakdowns.", "button_label": "Subscribe", "extra_duration": 5.0}, "output_clean": "output/video6_gradient_boosting_clean.mp4", "output_captioned": "output/video6_gradient_boosting_captioned.mp4", "audio_file": "/Users/nny124/manim-video/audio/video6_gradient_boosting_narration.wav"}')
+DATA = json.loads('{"video_id": "video8", "slug": "paper_replication_agents", "title": "Can AI Agents Replicate ML Papers?", "output_py": "script/video8_paper_replication_agents.py", "output_video": "video8_paper_replication_agents.mp4", "channel_name": "Explain This Paper", "background": "dark", "pixel_width": 1080, "pixel_height": 1920, "frame_width": 9, "frame_height": 16, "frame_rate": 60, "caption_style": {"enabled": true, "position": "bottom_center", "font_size": 34, "max_lines": 2}, "reference": {"title": "Coding-agents can replicate scientific machine learning papers", "authors": "Atharva Hans, Ilias Bilionis", "doi": "10.48550/arXiv.2607.02134", "source": "arxiv.org"}, "voiceover": [{"id": "V01", "text": "A coding agent can already read a machine learning paper, write code, run experiments, and produce a report. But that does not mean the paper was actually replicated.", "duration": 10.8, "visuals": [{"type": "boosting_chain", "steps": [{"tree": "Paper", "value": "read"}, {"tree": "Code", "value": "write"}, {"tree": "Run", "value": "test"}, {"tree": "Report", "value": "claim"}], "final": "Looks done?"}], "audio_file": "/Users/nny124/manim-video/audio/json_segments/video8_paper_replication_agents/segment_01.wav"}, {"id": "V02", "text": "The problem is evidence. A paper can contain many computational claims, and each claim needs a method, a run, a comparison, and proof that the result belongs in the final report.", "duration": 12.92, "visuals": [{"type": "boosting_chain", "steps": [{"tree": "Claim", "value": "target"}, {"tree": "Method", "value": "rebuild"}, {"tree": "Run", "value": "execute"}, {"tree": "Compare", "value": "check"}], "final": "Evidence"}], "audio_file": "/Users/nny124/manim-video/audio/json_segments/video8_paper_replication_agents/segment_02.wav"}, {"id": "V03", "text": "This paper introduces Paper-replication, a workflow that turns each selected paper claim into a target the agent must prove with recorded evidence.", "duration": 9.04, "visuals": [{"type": "boosting_chain", "steps": [{"tree": "Select", "value": "claim"}, {"tree": "Record", "value": "target"}, {"tree": "Produce", "value": "output"}, {"tree": "Attach", "value": "proof"}], "final": "Matched target"}], "audio_file": "/Users/nny124/manim-video/audio/json_segments/video8_paper_replication_agents/segment_03.wav"}, {"id": "V04", "text": "The clever part is that progress lives in workspace files, not in the agent\'s final message. The workspace records targets, assumptions, runs, provenance, and comparison evidence.", "duration": 12.36, "visuals": [{"type": "boosting_chain", "steps": [{"tree": "Targets", "value": "list"}, {"tree": "Ledger", "value": "state"}, {"tree": "Runs", "value": "logs"}, {"tree": "Proof", "value": "links"}], "final": "Workspace"}], "audio_file": "/Users/nny124/manim-video/audio/json_segments/video8_paper_replication_agents/segment_04.wav"}, {"id": "V05", "text": "Then validation checks decide whether the evidence is enough. A generated figure alone does not count unless it is linked to the claim, the method, the run, and the comparison.", "duration": 10.88, "visuals": [{"type": "boosting_chain", "steps": [{"tree": "Figure", "value": "output"}, {"tree": "Claim", "value": "link"}, {"tree": "Run", "value": "source"}, {"tree": "Check", "value": "pass"}], "final": "Accepted"}], "audio_file": "/Users/nny124/manim-video/audio/json_segments/video8_paper_replication_agents/segment_05.wav"}, {"id": "V06", "text": "In their test, the workflow ran twelve independent replications across four scientific machine learning papers, and all one hundred fifty eight recorded targets were matched with report coverage.", "duration": 11.36, "visuals": [{"type": "boosting_chain", "steps": [{"tree": "4 papers", "value": "input"}, {"tree": "12 runs", "value": "agents"}, {"tree": "158 targets", "value": "tracked"}, {"tree": "Reports", "value": "covered"}], "final": "All matched"}], "audio_file": "/Users/nny124/manim-video/audio/json_segments/video8_paper_replication_agents/segment_06.wav"}, {"id": "V07", "text": "If you\'d like to explore the research yourself, read more at arxiv.org. The full paper is linked in the description. Click subscribe to follow Explain This Paper.", "duration": 10.08, "visuals": [{"type": "reference_card", "show_subscribe": true, "subscribe_button_label": "Subscribe", "subscribe_text": "Click subscribe to follow Explain This Paper.", "subscribe_cue_word_index": 20, "subscribe_cue_seconds": 7.47}], "hold_after_audio": 0.0, "audio_file": "/Users/nny124/manim-video/audio/json_segments/video8_paper_replication_agents/segment_07.wav"}], "subscribe_cta": {"enabled": true, "text": "Click subscribe to follow Explain This Paper.", "button_label": "Subscribe", "extra_duration": 0.0}, "output_clean": "output/video8_paper_replication_agents_clean.mp4", "output_captioned": "output/video8_paper_replication_agents_captioned.mp4", "audio_file": "/Users/nny124/manim-video/audio/video8_paper_replication_agents_narration.wav"}')
 
 # Vertical YouTube Shorts format
 config.pixel_width = int(DATA.get("pixel_width", 1080))
@@ -93,10 +93,13 @@ class AutoGeneratedScene(Scene):
         else:
             self.wait(run_time)
 
-    def clear_main_objects(self, run_time: float = 0.35):
+    def clear_main_objects(self, run_time: float = 0.0):
         targets = list(self.mobjects)
         if targets:
-            self.play(*[FadeOut(m) for m in targets], run_time=run_time)
+            if run_time > 0:
+                self.play(*[FadeOut(m) for m in targets], run_time=run_time)
+            else:
+                self.remove(*targets)
 
     # -------------------------
     # Shape helpers
@@ -151,7 +154,8 @@ class AutoGeneratedScene(Scene):
             self.add_sound(segment_audio)
 
         visuals = segment.get("visuals") or [{"type": "text_card"}]
-        primary = visuals[0]
+        primary = dict(visuals[0])
+        primary["_hold_after_audio"] = float(segment.get("hold_after_audio", 0) or 0)
         visual_type = primary.get("type", "text_card")
         method = getattr(self, f"show_{visual_type}", None)
         if method is None:
@@ -298,9 +302,133 @@ class AutoGeneratedScene(Scene):
         ]
         self.play_beats_with_captions(chunks, beats, duration)
 
+    def show_input_to_model(self, payload: Dict[str, Any], duration: float, text: str):
+        chunks = self.split_caption(text, max_words=8)
+        self.clear_main_objects()
+        input_labels = payload.get("input_labels") or ["Input A", "Input B"]
+        left_box = self.box(input_labels[0], 2.2, 1.0, self.accent).move_to(LEFT * 2.6 + UP * 1.1)
+        right_box = self.box(input_labels[1] if len(input_labels) > 1 else "Input", 2.2, 1.0, self.accent2).move_to(LEFT * 2.6 + DOWN * 0.9)
+        model = self.box(payload.get("model_label", "Model"), 2.8, 1.45, self.good, font_size=30).move_to(RIGHT * 0.2 + UP * 0.1)
+        output = self.box(payload.get("output_label", "Output"), 2.5, 1.0, self.accent2, font_size=28).move_to(RIGHT * 2.9 + UP * 0.1)
+        a1 = self.arrow_between(left_box, model)
+        a2 = self.arrow_between(right_box, model)
+        a3 = self.arrow_between(model, output)
+        beats = [
+            [DrawBorderThenFill(left_box), DrawBorderThenFill(right_box)],
+            [GrowArrow(a1), GrowArrow(a2), DrawBorderThenFill(model)],
+            [GrowArrow(a3), FadeIn(output)],
+            [Circumscribe(model)],
+        ]
+        self.play_beats_with_captions(chunks, beats, duration)
+
+    def show_multimodal_model(self, payload: Dict[str, Any], duration: float, text: str):
+        chunks = self.split_caption(text, max_words=8)
+        self.clear_main_objects()
+        left = self.box(payload.get("left_label", "Text"), 2.1, 1.0, self.accent).move_to(LEFT * 2.7)
+        right = self.box(payload.get("right_label", "Vision"), 2.1, 1.0, self.accent2).move_to(RIGHT * 2.7)
+        center = self.box(payload.get("center_label", "Shared model"), 3.0, 1.4, self.good, font_size=30).move_to(UP * 1.5)
+        output = self.box(payload.get("output_label", "Actions"), 2.5, 1.0, self.accent2, font_size=28).move_to(DOWN * 2.0)
+        a1 = Arrow(left.get_top(), center.get_left() + UP * 0.1, buff=0.15, color=self.fg, stroke_width=3)
+        a2 = Arrow(right.get_top(), center.get_right() + UP * 0.1, buff=0.15, color=self.fg, stroke_width=3)
+        a3 = Arrow(center.get_bottom(), output.get_top(), buff=0.15, color=self.fg, stroke_width=3)
+        beats = [
+            [DrawBorderThenFill(left), DrawBorderThenFill(right)],
+            [GrowArrow(a1), GrowArrow(a2), DrawBorderThenFill(center)],
+            [GrowArrow(a3), FadeIn(output)],
+            [Circumscribe(center)],
+        ]
+        self.play_beats_with_captions(chunks, beats, duration)
+
+    def show_joint_training(self, payload: Dict[str, Any], duration: float, text: str):
+        chunks = self.split_caption(text, max_words=8)
+        self.clear_main_objects()
+        streams = payload.get("streams") or ["Stream A", "Stream B"]
+        top = self.box(streams[0], 2.5, 0.95, self.accent).move_to(LEFT * 2.4 + UP * 1.8)
+        bottom = self.box(streams[1] if len(streams) > 1 else "Stream B", 2.5, 0.95, self.accent2).move_to(LEFT * 2.4 + DOWN * 0.6)
+        center = self.box(payload.get("center_label", "Joint optimization"), 3.2, 1.3, self.good, font_size=28).move_to(RIGHT * 0.5 + UP * 0.6)
+        output = self.box(payload.get("output_label", "Shared reasoning"), 3.0, 1.0, self.accent2, font_size=26).move_to(RIGHT * 2.0 + DOWN * 2.0)
+        a1 = self.arrow_between(top, center)
+        a2 = self.arrow_between(bottom, center)
+        a3 = Arrow(center.get_bottom(), output.get_top(), buff=0.15, color=self.fg, stroke_width=3)
+        beats = [
+            [DrawBorderThenFill(top), DrawBorderThenFill(bottom)],
+            [GrowArrow(a1), GrowArrow(a2), DrawBorderThenFill(center)],
+            [GrowArrow(a3), FadeIn(output)],
+            [Circumscribe(output)],
+        ]
+        self.play_beats_with_captions(chunks, beats, duration)
+
+    def show_task_decomposition(self, payload: Dict[str, Any], duration: float, text: str):
+        chunks = self.split_caption(text, max_words=8)
+        self.clear_main_objects()
+        main_task = self.box(payload.get("main_task", "Main task"), 3.2, 1.15, self.bad, font_size=30).move_to(UP * 2.4)
+        subtasks = payload.get("subtasks") or ["A", "B", "C", "D"]
+        task_boxes = VGroup()
+        positions = [LEFT * 2.6 + DOWN * 0.1, RIGHT * 0 + DOWN * 0.1, LEFT * 2.6 + DOWN * 2.0, RIGHT * 0 + DOWN * 2.0]
+        for idx, label in enumerate(subtasks[:4]):
+            b = self.box(label, 2.0, 0.9, self.good if idx % 2 == 0 else self.accent2, font_size=26).move_to(positions[idx])
+            task_boxes.add(b)
+        arrows = VGroup(*[
+            Arrow(main_task.get_bottom(), box.get_top(), buff=0.12, color=self.fg, stroke_width=2.8)
+            for box in task_boxes
+        ])
+        beats = [[DrawBorderThenFill(main_task)]]
+        for idx, box in enumerate(task_boxes):
+            beats.append([GrowArrow(arrows[idx]), DrawBorderThenFill(box)])
+        beats.append([Circumscribe(task_boxes)])
+        self.play_beats_with_captions(chunks, beats, duration)
+
+    def show_parallel_agents_latency(self, payload: Dict[str, Any], duration: float, text: str):
+        chunks = self.split_caption(text, max_words=8)
+        self.clear_main_objects()
+        single = self.box(payload.get("single_agent_label", "Single agent"), 2.4, 0.95, self.bad, font_size=26).move_to(LEFT * 2.6 + UP * 2.5)
+        single_steps = VGroup(*[
+            self.box(label, 1.7, 0.72, self.bad, font_size=22).move_to(LEFT * 2.6 + UP * (1.1 - i * 1.0))
+            for i, label in enumerate(["Plan", "Search", "Code", "Check"])
+        ])
+        swarm = self.box(payload.get("swarm_label", "Agent Swarm"), 2.5, 0.95, self.good, font_size=26).move_to(RIGHT * 2.6 + UP * 2.5)
+        swarm_steps = VGroup(*[
+            self.box(label, 1.55, 0.72, self.good, font_size=20).move_to(RIGHT * (1.2 + (i % 2) * 2.2) + UP * (1.0 - (i // 2) * 1.2))
+            for i, label in enumerate(["Plan", "Search", "Code", "Check"])
+        ])
+        speed = self.box(payload.get("speedup", "4x faster"), 2.4, 0.95, self.accent2, font_size=28).move_to(DOWN * 2.5)
+        single_arrows = VGroup(*[
+            Arrow(single_steps[i].get_bottom(), single_steps[i + 1].get_top(), buff=0.08, color=self.fg, stroke_width=2.5)
+            for i in range(len(single_steps) - 1)
+        ])
+        beats = [
+            [DrawBorderThenFill(single), DrawBorderThenFill(swarm)],
+            [FadeIn(single_steps[0]), FadeIn(single_steps[1]), FadeIn(single_steps[2]), FadeIn(single_steps[3])],
+            [GrowArrow(single_arrows[0]), GrowArrow(single_arrows[1]), GrowArrow(single_arrows[2])],
+            [FadeIn(swarm_steps[0]), FadeIn(swarm_steps[1]), FadeIn(swarm_steps[2]), FadeIn(swarm_steps[3])],
+            [FadeIn(speed), Circumscribe(speed)],
+        ]
+        self.play_beats_with_captions(chunks, beats, duration)
+
+    def show_coordination_summary(self, payload: Dict[str, Any], duration: float, text: str):
+        chunks = self.split_caption(text, max_words=8)
+        self.clear_main_objects()
+        center = self.box("Agentic model", 3.1, 1.15, self.good, font_size=30).move_to(UP * 0.6)
+        items = payload.get("items") or ["Item 1", "Item 2", "Item 3"]
+        labels = VGroup()
+        positions = [LEFT * 2.8 + DOWN * 1.8, ORIGIN + DOWN * 2.2, RIGHT * 2.8 + DOWN * 1.8]
+        arrows = VGroup()
+        for idx, item in enumerate(items[:3]):
+            lab = self.box(item, 2.2, 0.9, self.accent if idx == 0 else self.accent2 if idx == 1 else self.bad, font_size=24).move_to(positions[idx])
+            labels.add(lab)
+            arrows.add(Arrow(center.get_bottom(), lab.get_top(), buff=0.12, color=self.fg, stroke_width=2.8))
+        beats = [[DrawBorderThenFill(center)]]
+        for idx, lab in enumerate(labels):
+            beats.append([GrowArrow(arrows[idx]), DrawBorderThenFill(lab)])
+        beats.append([Circumscribe(labels)])
+        self.play_beats_with_captions(chunks, beats, duration)
+
     def show_reference_card(self, payload: Dict[str, Any], duration: float, text: str):
         self.reference_shown = True
         chunks = self.split_caption(text, max_words=8) if text else []
+        hold_after_audio = float(payload.get("_hold_after_audio", 0) or 0)
+        audio_window = max(0.8, duration - hold_after_audio)
+        content_duration = max(0.0, audio_window - 0.8)
         self.clear_main_objects()
         ref = DATA.get("reference", {})
         title = ref.get("title", DATA.get("title", "Untitled"))
@@ -327,31 +455,39 @@ class AutoGeneratedScene(Scene):
             subscribe_button = RoundedRectangle(corner_radius=0.22, width=3.2, height=0.78, color=RED, stroke_width=0)
             subscribe_button.set_fill(RED, opacity=1)
             subscribe_text = self.t(button_label, 26, WHITE, BOLD, max_width=2.7).move_to(subscribe_button.get_center())
-            subscribe_group = VGroup(subscribe_button, subscribe_text).next_to(logo, DOWN, buff=0.35)
+            subscribe_group = VGroup(subscribe_button, subscribe_text).next_to(card, DOWN, buff=0.35)
+            logo.next_to(subscribe_group, DOWN, buff=0.28)
+        elapsed = 0.0
         self.play(DrawBorderThenFill(card), FadeIn(heading), run_time=0.8)
+        elapsed += 0.8
         if chunks:
             first = chunks[0]
-            self.captioned_play(first, FadeIn(lines), run_time=max(0.8, duration / max(3, len(chunks) + 2)))
+            first_run = max(0.4, content_duration / max(3, len(chunks) + 2))
+            self.captioned_play(first, FadeIn(lines), run_time=first_run)
+            elapsed += first_run
+            if subscribe_group is not None:
+                subscribe_in = 0.35
+                self.play(FadeIn(subscribe_group, shift=UP * 0.12), run_time=subscribe_in)
+                elapsed += subscribe_in
             remaining = chunks[1:]
-            per = max(0.4, (duration - 1.6) / max(1, len(remaining) + 1))
+            per = max(0.3, max(0.0, content_duration - first_run) / max(1, len(remaining) + 1))
             for ch in remaining:
-                self.captioned_play(ch, Indicate(card), run_time=per)
+                self.captioned_play(ch, run_time=per)
+                elapsed += per
             final_caption = remaining[-1] if remaining else first
-            final_anims = [FadeIn(logo)]
-            if subscribe_group is not None:
-                final_anims.append(FadeIn(subscribe_group, shift=UP * 0.12))
-            self.captioned_play(final_caption, *final_anims, run_time=per)
-            if subscribe_group is not None:
-                self.captioned_play(final_caption, subscribe_group.animate.scale(1.04), run_time=min(0.45, per))
-                self.captioned_play(final_caption, subscribe_group.animate.scale(1 / 1.04), run_time=min(0.35, per))
+            self.captioned_play(final_caption, FadeIn(logo), run_time=per)
+            elapsed += per
+            if elapsed < audio_window:
+                self.wait(audio_window - elapsed)
         else:
+            run_time = max(1.0, content_duration)
             anims = [FadeIn(lines), FadeIn(logo)]
             if subscribe_group is not None:
                 anims.append(FadeIn(subscribe_group, shift=UP * 0.12))
-            self.play(*anims, run_time=max(1.0, duration))
-            if subscribe_group is not None:
-                self.play(subscribe_group.animate.scale(1.04), run_time=0.45)
-                self.play(subscribe_group.animate.scale(1 / 1.04), run_time=0.35)
+            self.play(*anims, run_time=run_time)
+            elapsed += run_time
+            if elapsed < audio_window:
+                self.wait(audio_window - elapsed)
 
     def play_beats_with_captions(self, chunks: List[str], beats: List[List], duration: float):
         if not chunks:

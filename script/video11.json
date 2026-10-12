@@ -1,0 +1,152 @@
+{
+  "video_id": "video11",
+  "slug": "getting_into_ai_engineering",
+  "title": "How To Get Into AI Engineering",
+  "output_py": "video11_getting_into_ai_engineering.py",
+  "output_video": "../output/video11_getting_into_ai_engineering_clean.mp4",
+  "output_clean": "output/video11_getting_into_ai_engineering_clean.mp4",
+  "output_captioned": "output/video11_getting_into_ai_engineering_captioned.mp4",
+  "channel_name": "Explain This Paper",
+  "background": "dark",
+  "pixel_width": 1080,
+  "pixel_height": 1920,
+  "frame_width": 9,
+  "frame_height": 16,
+  "frame_rate": 60,
+  "caption_style": {
+    "enabled": true,
+    "position": "bottom_center",
+    "font_size": 34,
+    "max_lines": 2
+  },
+  "reference": {
+    "title": "Getting Started With AI Engineering",
+    "authors": "Explain This Paper",
+    "doi": "explainthispaper.dev/ai-engineering",
+    "source": "explainthispaper.dev"
+  },
+  "subscribe_cta": {
+    "enabled": true,
+    "text": "Click subscribe to follow Explain This Paper for more simple AI and machine learning breakdowns.",
+    "button_label": "Subscribe",
+    "extra_duration": 0.0
+  },
+  "voiceover": [
+    {
+      "id": "V01",
+      "text": "So you want to get into AI engineering, but everyone tells you something different. Learn math, do a PhD, just use the API. Here is the path that actually works.",
+      "duration": 10.84,
+      "visuals": [
+        {
+          "type": "text_card",
+          "title": "How to get into AI engineering"
+        }
+      ],
+      "audio_file": "/Users/nny124/Personal/coding-projects/manim-video/audio/json_segments/video11_getting_into_ai_engineering/segment_01.wav"
+    },
+    {
+      "id": "V02",
+      "text": "Step one is programming. Get genuinely comfortable with Python, plus git, the command line, and one web framework like FastAPI. This is the daily tool of the job.",
+      "duration": 10.76,
+      "visuals": [
+        {
+          "type": "roadmap_steps",
+          "title": "The roadmap",
+          "steps": [
+            "Python + tooling",
+            "Math and ML basics",
+            "Build real projects",
+            "Ship and share"
+          ]
+        }
+      ],
+      "audio_file": "/Users/nny124/Personal/coding-projects/manim-video/audio/json_segments/video11_getting_into_ai_engineering/segment_02.wav"
+    },
+    {
+      "id": "V03",
+      "text": "Step two is the foundations, but only what you need. Linear algebra, probability, and gradient descent. You are not proving theorems, you are building intuition for how models learn.",
+      "duration": 13.24,
+      "visuals": [
+        {
+          "type": "benchmark_score_bars",
+          "title": "Focus your effort",
+          "labels": [
+            "Linear algebra",
+            "Probability",
+            "Optimization",
+            "Deep learning"
+          ],
+          "values": [
+            70.0,
+            65.0,
+            60.0,
+            90.0
+          ]
+        }
+      ],
+      "audio_file": "/Users/nny124/Personal/coding-projects/manim-video/audio/json_segments/video11_getting_into_ai_engineering/segment_03.wav"
+    },
+    {
+      "id": "V04",
+      "text": "Step three is building. Pick one project and finish it. A retrieval augmented chatbot, a fine tuned classifier, an evaluation harness. Finished projects beat ten half started ones.",
+      "duration": 13.44,
+      "visuals": [
+        {
+          "type": "synthesis_funnel",
+          "final_label": "One finished project"
+        }
+      ],
+      "audio_file": "/Users/nny124/Personal/coding-projects/manim-video/audio/json_segments/video11_getting_into_ai_engineering/segment_04.wav"
+    },
+    {
+      "id": "V05",
+      "text": "Step four is the modern stack. Large language models, prompt and context engineering, retrieval, and evaluation. This is where most of the industry hiring is happening right now.",
+      "duration": 11.04,
+      "visuals": [
+        {
+          "type": "action_space_menu",
+          "center_label": "AI engineer stack",
+          "options": [
+            "LLMs + prompts",
+            "RAG + vectors",
+            "Eval + deployment"
+          ]
+        }
+      ],
+      "audio_file": "/Users/nny124/Personal/coding-projects/manim-video/audio/json_segments/video11_getting_into_ai_engineering/segment_05.wav"
+    },
+    {
+      "id": "V06",
+      "text": "Step five is proving it in public. Write up what you built, share your code, and talk about what broke. Your portfolio is your resume, and shipping small things repeatedly is the fastest way to grow.",
+      "duration": 13.04,
+      "visuals": [
+        {
+          "type": "roadmap_steps",
+          "title": "Your next move",
+          "steps": [
+            "Build one thing",
+            "Write it up publicly",
+            "Share the code"
+          ]
+        }
+      ],
+      "audio_file": "/Users/nny124/Personal/coding-projects/manim-video/audio/json_segments/video11_getting_into_ai_engineering/segment_06.wav"
+    },
+    {
+      "id": "V07",
+      "text": "If you'd like to explore this further, read more at explainthispaper.dev. The full guide is linked in the description. Click subscribe to follow Explain This Paper for more simple AI and machine learning breakdowns.",
+      "duration": 13.48,
+      "visuals": [
+        {
+          "type": "reference_card",
+          "show_subscribe": true,
+          "subscribe_button_label": "Subscribe",
+          "subscribe_text": "Click subscribe to follow Explain This Paper for more simple AI and machine learning breakdowns.",
+          "subscribe_cue_seconds": 7.6
+        }
+      ],
+      "audio_file": "/Users/nny124/Personal/coding-projects/manim-video/audio/json_segments/video11_getting_into_ai_engineering/segment_07.wav"
+    }
+  ],
+  "audio_file": "/Users/nny124/Personal/coding-projects/manim-video/audio/video11_getting_into_ai_engineering_narration.wav"
+}
