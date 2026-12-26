@@ -1,0 +1,118 @@
+1
+00:00:00,000 --> 00:00:02,170
+Test-time scaling
+is the idea that a language
+
+2
+00:00:02,220 --> 00:00:04,130
+model can think
+harder during inference.
+
+3
+00:00:04,180 --> 00:00:07,770
+But most systems
+decide the compute budget in advance.
+
+4
+00:00:07,820 --> 00:00:10,010
+ATLAS changes the controller.
+
+5
+00:00:10,060 --> 00:00:12,190
+Instead of a human
+written loop,
+
+6
+00:00:12,240 --> 00:00:15,090
+an orchestrator model
+decides when to explore,
+
+7
+00:00:15,140 --> 00:00:18,390
+when to stop, and
+how to synthesize the answer.
+
+8
+00:00:18,440 --> 00:00:21,810
+Each explore call sends
+a fresh independent solver
+
+9
+00:00:21,860 --> 00:00:23,310
+back to
+the original problem.
+
+10
+00:00:23,360 --> 00:00:27,090
+The orchestrator collects
+candidate answers as evidence.
+
+11
+00:00:27,140 --> 00:00:30,730
+The action space can
+stay simple, or expand
+
+12
+00:00:30,780 --> 00:00:32,590
+to include solver choice,
+
+13
+00:00:32,640 --> 00:00:34,850
+reasoning effort,
+and prompting strategy.
+
+14
+00:00:34,900 --> 00:00:38,530
+The important trick
+is stateful evidence management.
+
+15
+00:00:38,580 --> 00:00:42,050
+The same orchestrator
+sees the whole history before
+
+16
+00:00:42,100 --> 00:00:43,390
+choosing the final answer.
+
+17
+00:00:43,440 --> 00:00:44,630
+In the paper,
+
+18
+00:00:44,680 --> 00:00:46,970
+ATLAS was tested
+on scientific questions,
+
+19
+00:00:47,020 --> 00:00:51,510
+code generation, graduate level
+Q and A, and visual
+
+20
+00:00:51,560 --> 00:00:52,510
+reasoning benchmarks.
+
+21
+00:00:52,560 --> 00:00:55,270
+If you'd
+like to explore the research yourself,
+
+22
+00:00:55,680 --> 00:00:56,830
+read more at arxiv.org.
+
+23
+00:00:56,880 --> 00:00:59,370
+The full paper
+is linked in the description.
+
+24
+00:00:59,420 --> 00:01:03,150
+Click subscribe to follow
+Explain This Paper for more
+
+25
+00:01:03,200 --> 00:01:05,330
+simple AI and machine
+learning breakdowns.

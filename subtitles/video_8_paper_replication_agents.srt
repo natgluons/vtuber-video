@@ -1,0 +1,168 @@
+1
+00:00:00,000 --> 00:00:02,160
+A coding agent
+can already read
+
+2
+00:00:02,160 --> 00:00:04,320
+a machine learning
+paper, write code,
+
+3
+00:00:04,320 --> 00:00:06,480
+run experiments, and
+produce a report.
+
+4
+00:00:06,480 --> 00:00:08,640
+But that does
+not mean the
+
+5
+00:00:08,640 --> 00:00:10,800
+paper was actually replicated.
+
+6
+00:00:10,800 --> 00:00:12,953
+The problem is
+evidence. A paper
+
+7
+00:00:12,953 --> 00:00:15,107
+can contain many
+computational claims, and
+
+8
+00:00:15,107 --> 00:00:17,260
+each claim needs
+a method, a
+
+9
+00:00:17,260 --> 00:00:19,413
+run, a comparison,
+and proof that
+
+10
+00:00:19,413 --> 00:00:21,567
+the result belongs
+in the final
+
+11
+00:00:21,567 --> 00:00:23,720
+report.
+
+12
+00:00:23,720 --> 00:00:25,980
+This paper introduces
+Paper-replication, a workflow
+
+13
+00:00:25,980 --> 00:00:28,240
+that turns each
+selected paper claim
+
+14
+00:00:28,240 --> 00:00:30,500
+into a target
+the agent must
+
+15
+00:00:30,500 --> 00:00:32,760
+prove with recorded evidence.
+
+16
+00:00:32,760 --> 00:00:35,232
+The clever part
+is that progress
+
+17
+00:00:35,232 --> 00:00:37,704
+lives in workspace
+files, not in
+
+18
+00:00:37,704 --> 00:00:40,176
+the agent's final
+message. The workspace
+
+19
+00:00:40,176 --> 00:00:42,648
+records targets, assumptions,
+runs, provenance, and
+
+20
+00:00:42,648 --> 00:00:45,120
+comparison evidence.
+
+21
+00:00:45,120 --> 00:00:47,296
+Then validation checks
+decide whether the
+
+22
+00:00:47,296 --> 00:00:49,472
+evidence is enough.
+A generated figure
+
+23
+00:00:49,472 --> 00:00:51,648
+alone does not
+count unless it
+
+24
+00:00:51,648 --> 00:00:53,824
+is linked to
+the claim, the
+
+25
+00:00:53,824 --> 00:00:56,000
+method, the run,
+and the comparison.
+
+26
+00:00:56,000 --> 00:00:58,272
+In their test,
+the workflow ran
+
+27
+00:00:58,272 --> 00:01:00,544
+twelve independent replications
+across four scientific
+
+28
+00:01:00,544 --> 00:01:02,816
+machine learning papers,
+and all one
+
+29
+00:01:02,816 --> 00:01:05,088
+hundred fifty eight
+recorded targets were
+
+30
+00:01:05,088 --> 00:01:07,360
+matched with report coverage.
+
+31
+00:01:07,360 --> 00:01:09,376
+If you'd like
+to explore the
+
+32
+00:01:09,376 --> 00:01:11,392
+research yourself, read
+more at arxiv.org.
+
+33
+00:01:11,392 --> 00:01:13,408
+The full paper
+is linked in
+
+34
+00:01:13,408 --> 00:01:15,424
+the description. Click
+subscribe to follow
+
+35
+00:01:15,424 --> 00:01:17,440
+Explain This Paper.

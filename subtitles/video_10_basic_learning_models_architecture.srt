@@ -1,0 +1,454 @@
+1
+00:00:00,000 --> 00:00:06,520
+Machine learning models can look very different on the inside,
+but most of them follow one simple pattern.
+
+2
+00:00:06,520 --> 00:00:11,520
+Data goes in, the model transforms that data and a prediction
+comes out.
+
+3
+00:00:11,520 --> 00:00:18,120
+In this video, we will compare several basic learning models
+by focusing on architecture rather than code.
+
+4
+00:00:18,120 --> 00:00:24,120
+We will look at linear regression, logistic regression,
+decision trees, random forests,
+
+5
+00:00:24,120 --> 00:00:27,760
+K means clustering, and a basic neural network.
+
+6
+00:00:27,760 --> 00:00:35,120
+The goal is not to memorize formulas, the goal is to see what
+kind of structure each model uses to learn from data
+
+7
+00:00:35,120 --> 00:00:37,680
+and why those structures behave different.
+
+8
+00:00:37,680 --> 00:00:39,920
+Start with the full card.
+
+9
+00:00:39,920 --> 00:00:45,640
+We collect examples, turn them into features, send those
+features through a model architecture,
+
+10
+00:00:45,640 --> 00:00:49,440
+calculate an output and compare that output with reality.
+
+11
+00:00:49,440 --> 00:00:55,960
+When the task is supervised learning, the model receives both
+inputs and correct answers during training.
+
+12
+00:00:55,960 --> 00:01:03,480
+When the task is unsupervised learning, the model only
+receives the inputs and must discover structure on its own.
+
+13
+00:01:03,480 --> 00:01:06,760
+Linear regression is the simplest place to start.
+
+14
+00:01:06,760 --> 00:01:09,800
+Its architecture is almost just a weighted sum.
+
+15
+00:01:09,800 --> 00:01:12,800
+Each feature gets multiplied by a weight.
+
+16
+00:01:12,800 --> 00:01:18,720
+Then the model adds those weighted features together by its
+term to produce one contemporary.
+
+17
+00:01:18,720 --> 00:01:20,800
+That is, was one now.
+
+18
+00:01:20,800 --> 00:01:25,480
+Every input feature pushes the final prediction up or down in
+a straight line.
+
+19
+00:01:25,520 --> 00:01:29,680
+If you imagine house price prediction, square footage might
+add value,
+
+20
+00:01:29,680 --> 00:01:34,080
+age might subtract value, and location quality might add even
+more.
+
+21
+00:01:34,080 --> 00:01:38,480
+The architecture is shallow, direct, and easy to interpret.
+
+22
+00:01:38,480 --> 00:01:44,640
+But linear regression only works well when the target is
+continuous and the relationship is roughly linear.
+
+23
+00:01:44,640 --> 00:01:48,000
+It does not naturally create categories like yes or no.
+
+24
+00:01:48,000 --> 00:01:51,400
+The logistic regression keeps almost the same front half.
+
+25
+00:01:51,400 --> 00:01:54,800
+It still computes a weighted sum from the input features.
+
+26
+00:01:54,800 --> 00:01:57,960
+The main architectural difference is the output lay.
+
+27
+00:01:57,960 --> 00:02:04,840
+Instead of leaving the score as any real number, logistic
+regression passes their score through a sigmoid curve.
+
+28
+00:02:04,840 --> 00:02:10,120
+That sigmoid squeezes the output into a probability between
+zero and one.
+
+29
+00:02:10,120 --> 00:02:14,280
+Now the model can answer questions like, will a customer
+churn?
+
+30
+00:02:14,280 --> 00:02:15,960
+Will an email be spam?
+
+31
+00:02:15,960 --> 00:02:18,800
+Or will a transaction be fraudulent?
+
+32
+00:02:18,800 --> 00:02:23,720
+So linear regression and logistic regression share a very
+similar shape.
+
+33
+00:02:23,720 --> 00:02:29,000
+The difference is mostly the interpretation instead of one way
+to the equation.
+
+34
+00:02:29,000 --> 00:02:31,920
+They build a branching structure of questions.
+
+35
+00:02:31,920 --> 00:02:36,160
+At each internal node, the model checks one three-shris,
+
+36
+00:02:36,160 --> 00:02:41,200
+is age at grade grade that is income below 50,000.
+
+37
+00:02:41,200 --> 00:02:44,000
+Is the pixel darker than this value?
+
+38
+00:02:44,000 --> 00:02:48,600
+Every example travels down one path until it reaches a leaf.
+
+39
+00:02:48,600 --> 00:02:53,680
+That leaf stores the prediction, either a class label or an
+average numeric.
+
+40
+00:02:53,680 --> 00:03:00,320
+The strength of the tree architecture is that it naturally
+handles non-linear rules.
+
+41
+00:03:00,320 --> 00:03:03,920
+The weakness is that a single tree can become unstable,
+
+42
+00:03:03,920 --> 00:03:08,960
+because small data changes may produce a very different set of
+branches.
+
+43
+00:03:08,960 --> 00:03:11,640
+Random forest keeps the tree idea,
+
+44
+00:03:11,640 --> 00:03:16,240
+but changes the overall architecture from one tree to working
+together.
+
+45
+00:03:16,240 --> 00:03:19,880
+Eat armed, under a trontante is revamped vault.
+
+46
+00:03:19,880 --> 00:03:22,240
+This makes the trees less correlated.
+
+47
+00:03:22,280 --> 00:03:26,520
+During prediction, all trees vote or average their answers.
+
+48
+00:03:26,520 --> 00:03:31,280
+The forest architecture trades interpretate into purpley
+forcibility,
+
+49
+00:03:31,280 --> 00:03:35,120
+and often often deliver stronger performance than a single
+tree.
+
+50
+00:03:35,120 --> 00:03:36,640
+Notice the pattern here.
+
+51
+00:03:36,640 --> 00:03:40,720
+Linear and logistic regression depend on one global equation.
+
+52
+00:03:40,720 --> 00:03:43,160
+Trees depend on conditional routing.
+
+53
+00:03:43,160 --> 00:03:47,560
+Random forests depend on an ensemble of many routed
+protectors.
+
+54
+00:03:47,560 --> 00:03:49,880
+Now switch on a supervised model.
+
+55
+00:03:49,880 --> 00:03:52,800
+Every taites to the cowards to the care.
+
+56
+00:03:52,800 --> 00:03:55,640
+Revolves gmithal vikes, they could connect.
+
+57
+00:03:55,640 --> 00:03:58,720
+That two-step blue propites again and again.
+
+58
+00:03:58,720 --> 00:04:00,760
+Assign points.
+
+59
+00:04:00,760 --> 00:04:02,360
+Move centroids.
+
+60
+00:04:02,360 --> 00:04:03,760
+Assign points.
+
+61
+00:04:03,760 --> 00:04:05,560
+Move centroids.
+
+62
+00:04:05,560 --> 00:04:09,360
+The architecture is iterative rather than layered.
+
+63
+00:04:09,360 --> 00:04:13,760
+K means is useful because the visual logic is intuitive.
+
+64
+00:04:13,760 --> 00:04:15,760
+The visual logic is intuitive.
+
+65
+00:04:15,800 --> 00:04:20,200
+K means is useful because the visual logic is intuitive.
+
+66
+00:04:20,200 --> 00:04:23,000
+But it assumes clusters are roughly compact,
+
+67
+00:04:23,000 --> 00:04:26,640
+and you must decide the number of clusters in advance.
+
+68
+00:04:26,640 --> 00:04:29,520
+Finally, consider a basic neural network.
+
+69
+00:04:29,520 --> 00:04:31,680
+Its architecture is layered.
+
+70
+00:04:31,680 --> 00:04:34,240
+Inputs feed into hidden units.
+
+71
+00:04:34,240 --> 00:04:37,280
+Hidden units feed into deeper hidden units.
+
+72
+00:04:37,280 --> 00:04:40,320
+And the final layer produces the reticcion.
+
+73
+00:04:40,320 --> 00:04:42,440
+Inside eat night.
+
+74
+00:04:42,600 --> 00:04:44,560
+Theids combine it all with kind.
+
+75
+00:04:44,560 --> 00:04:49,120
+But after that sum, the network applies a non-linear
+activation,
+
+76
+00:04:49,120 --> 00:04:54,560
+which allows the archetyper to tap many transformations
+instead of one.
+
+77
+00:04:54,560 --> 00:04:56,240
+This is the key leap.
+
+78
+00:04:56,240 --> 00:05:00,120
+A neural network can build intermediate representations.
+
+79
+00:05:00,120 --> 00:05:02,760
+Early layers might detect simple patterns,
+
+80
+00:05:02,760 --> 00:05:06,240
+while later layers combine them into more abstract concepts.
+
+81
+00:05:06,240 --> 00:05:08,200
+Compared with linear regression,
+
+82
+00:05:08,200 --> 00:05:11,880
+the network is far more flexible compared with decision trees.
+
+83
+00:05:11,880 --> 00:05:15,480
+The network is network compared with linear regression.
+
+84
+00:05:15,480 --> 00:05:18,680
+Does missing entries are network, either intensive?
+
+85
+00:05:18,680 --> 00:05:21,040
+A does mean linear, intuning.
+
+86
+00:05:21,040 --> 00:05:22,760
+So when you compare architectures,
+
+87
+00:05:22,760 --> 00:05:25,120
+ask three to quite to me to breed.
+
+88
+00:05:25,120 --> 00:05:27,200
+Mon that is done, Niklai, about.
+
+89
+00:05:27,200 --> 00:05:30,120
+If information flows through one weighted path,
+
+90
+00:05:30,120 --> 00:05:33,240
+you are usually looking at a regression style model.
+
+91
+00:05:33,240 --> 00:05:35,520
+If information flows through branches,
+
+92
+00:05:35,520 --> 00:05:37,960
+you are looking at a tree style model.
+
+93
+00:05:37,960 --> 00:05:41,360
+If information flows through repeated centroid updates,
+
+94
+00:05:41,360 --> 00:05:43,120
+you are looking at clustering.
+
+95
+00:05:43,120 --> 00:05:46,640
+If information flows through stacked layers of activations,
+
+96
+00:05:46,640 --> 00:05:48,400
+you are looking at clustering.
+
+97
+00:05:48,400 --> 00:05:51,800
+If information flows through stacked layers of activations,
+
+98
+00:05:51,800 --> 00:05:54,120
+you are looking at a neural network.
+
+99
+00:05:54,120 --> 00:05:57,320
+No single architecture is universally best.
+
+100
+00:05:57,320 --> 00:06:00,640
+Simpler models are easier to explain and debug.
+
+101
+00:06:00,640 --> 00:06:04,320
+More complex architectures can capture richer structure,
+
+102
+00:06:04,320 --> 00:06:07,640
+but they introduce worn, worn more orders of danifed.
+
+103
+00:06:07,640 --> 00:06:10,160
+Once you understand the architecture,
+
+104
+00:06:10,160 --> 00:06:13,400
+the training objective and the prediction behavior
+
+105
+00:06:13,400 --> 00:06:16,280
+become much easier to reason about.
+
+106
+00:06:16,280 --> 00:06:19,240
+Click subscribe to follow, explain this paper
+
+107
+00:06:19,240 --> 00:06:22,800
+for more AI and machine learning breakdowns.

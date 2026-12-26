@@ -1,0 +1,152 @@
+1
+00:00:00,000 --> 00:00:01,832
+Imagine you're trying
+to predict the
+
+2
+00:00:01,832 --> 00:00:03,664
+price of a
+house. Your first
+
+3
+00:00:03,664 --> 00:00:05,496
+guess probably won't
+be perfect, but
+
+4
+00:00:05,496 --> 00:00:07,328
+what if you
+could keep correcting
+
+5
+00:00:07,328 --> 00:00:09,160
+your mistakes?
+
+6
+00:00:09,160 --> 00:00:11,008
+Gradient Boosting starts
+with one simple
+
+7
+00:00:11,008 --> 00:00:12,856
+decision tree. It
+makes an initial
+
+8
+00:00:12,856 --> 00:00:14,704
+prediction, then measures
+how far away
+
+9
+00:00:14,704 --> 00:00:16,552
+that prediction is
+from the real
+
+10
+00:00:16,552 --> 00:00:18,400
+answer.
+
+11
+00:00:18,400 --> 00:00:20,293
+Instead of building
+lots of independent
+
+12
+00:00:20,293 --> 00:00:22,187
+trees, the next
+tree focuses only
+
+13
+00:00:22,187 --> 00:00:24,080
+on correcting that error.
+
+14
+00:00:24,080 --> 00:00:25,973
+A third tree
+corrects the remaining
+
+15
+00:00:25,973 --> 00:00:27,867
+mistake. Then another
+tree fixes what's
+
+16
+00:00:27,867 --> 00:00:29,760
+left after that.
+
+17
+00:00:29,760 --> 00:00:31,760
+Each new tree
+learns from the
+
+18
+00:00:31,760 --> 00:00:33,760
+mistakes made by
+all the previous
+
+19
+00:00:33,760 --> 00:00:35,760
+trees. Little by
+little, the prediction
+
+20
+00:00:35,760 --> 00:00:37,760
+becomes more accurate.
+
+21
+00:00:37,760 --> 00:00:40,067
+That's the biggest
+difference from Random
+
+22
+00:00:40,067 --> 00:00:42,373
+Forest. Random Forest
+builds many trees
+
+23
+00:00:42,373 --> 00:00:44,680
+independently and averages
+them. Gradient Boosting
+
+24
+00:00:44,680 --> 00:00:46,987
+builds trees one
+after another, with
+
+25
+00:00:46,987 --> 00:00:49,293
+every new tree
+correcting the errors
+
+26
+00:00:49,293 --> 00:00:51,600
+of the previous ones.
+
+27
+00:00:51,600 --> 00:00:53,780
+If you'd like
+to explore the
+
+28
+00:00:53,780 --> 00:00:55,960
+research yourself, read
+more at projecteuclid.org.
+
+29
+00:00:55,960 --> 00:00:58,140
+The full paper
+is linked in
+
+30
+00:00:58,140 --> 00:01:00,320
+the description. Click
+subscribe to follow
+
+31
+00:01:00,320 --> 00:01:02,500
+Explain This Paper
+for more simple
+
+32
+00:01:02,500 --> 00:01:04,680
+machine learning breakdowns.

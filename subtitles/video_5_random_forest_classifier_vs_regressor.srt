@@ -1,0 +1,134 @@
+1
+00:00:00,000 --> 00:00:02,410
+Imagine you
+want to predict the price of a house
+
+2
+00:00:02,460 --> 00:00:04,550
+without asking
+a real estate expert.
+
+3
+00:00:05,400 --> 00:00:08,030
+How can a computer
+make a surprisingly accurate
+
+4
+00:00:08,080 --> 00:00:08,390
+guess?
+
+5
+00:00:09,080 --> 00:00:11,630
+A random forest learns
+from thousands of houses
+
+6
+00:00:11,680 --> 00:00:12,590
+that already sold.
+
+7
+00:00:13,440 --> 00:00:15,930
+Each house comes with features
+like square footage,
+
+8
+00:00:16,460 --> 00:00:19,190
+bedrooms, age, and the final
+sale price.
+
+9
+00:00:19,700 --> 00:00:20,470
+Inside the forest,
+
+10
+00:00:21,000 --> 00:00:23,850
+each decision tree asks
+simple questions about that
+
+11
+00:00:23,900 --> 00:00:24,310
+house.
+
+12
+00:00:24,900 --> 00:00:27,150
+Is it larger
+than 2,000 square feet?
+
+13
+00:00:27,200 --> 00:00:29,490
+Does it have
+more than three bedrooms?
+
+14
+00:00:30,140 --> 00:00:33,030
+By following those questions, the house
+lands in a leaf
+
+15
+00:00:33,080 --> 00:00:34,170
+with similar homes.
+
+16
+00:00:34,680 --> 00:00:37,590
+That leaf gives one
+price estimate, but one
+
+17
+00:00:37,640 --> 00:00:38,810
+tree is not enough.
+
+18
+00:00:39,580 --> 00:00:41,810
+A random forest
+builds many different trees,
+
+19
+00:00:42,360 --> 00:00:45,030
+each trained on a different
+random sample of houses.
+
+20
+00:00:45,600 --> 00:00:48,050
+Every tree gives its
+own estimate for the same
+
+21
+00:00:48,100 --> 00:00:48,450
+house.
+
+22
+00:00:49,000 --> 00:00:51,750
+Then the forest averages
+those estimates into one
+
+23
+00:00:51,800 --> 00:00:53,210
+final predicted price.
+
+24
+00:00:53,260 --> 00:00:56,070
+That is why random
+forests are so useful
+
+25
+00:00:56,120 --> 00:00:57,390
+for house price prediction.
+
+26
+00:00:57,940 --> 00:01:00,010
+If you
+want to explore the original research,
+
+27
+00:01:00,480 --> 00:01:01,990
+the paper
+is linked in the description.
+
+28
+00:01:02,560 --> 00:01:05,290
+Click subscribe to follow
+explain this paper for more
+
+29
+00:01:05,340 --> 00:01:07,310
+simple machine learning breakdowns.

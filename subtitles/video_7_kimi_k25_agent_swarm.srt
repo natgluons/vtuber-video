@@ -1,0 +1,154 @@
+1
+00:00:00,000 --> 00:00:02,016
+Imagine asking an
+AI to build
+
+2
+00:00:02,016 --> 00:00:04,032
+a website from
+a screenshot. A
+
+3
+00:00:04,032 --> 00:00:06,048
+normal model might
+answer step by
+
+4
+00:00:06,048 --> 00:00:08,064
+step, but Kimi
+K2.5 tries something
+
+5
+00:00:08,064 --> 00:00:10,080
+more ambitious.
+
+6
+00:00:10,080 --> 00:00:12,290
+The paper describes
+an open source
+
+7
+00:00:12,290 --> 00:00:14,500
+multimodal agentic model,
+meaning it can
+
+8
+00:00:14,500 --> 00:00:16,710
+work with both
+text and vision
+
+9
+00:00:16,710 --> 00:00:18,920
+while also planning actions.
+
+10
+00:00:18,920 --> 00:00:21,413
+Instead of treating
+images and words
+
+11
+00:00:21,413 --> 00:00:23,907
+as separate problems,
+the training process
+
+12
+00:00:23,907 --> 00:00:26,400
+makes the two
+modalities improve together.
+
+13
+00:00:26,400 --> 00:00:28,730
+The most interesting
+idea is Agent
+
+14
+00:00:28,730 --> 00:00:31,060
+Swarm. The model
+breaks a hard
+
+15
+00:00:31,060 --> 00:00:33,390
+task into smaller
+subproblems, then sends
+
+16
+00:00:33,390 --> 00:00:35,720
+them to different agents.
+
+17
+00:00:35,720 --> 00:00:37,736
+Those agents work
+in parallel instead
+
+18
+00:00:37,736 --> 00:00:39,752
+of waiting in
+one long line.
+
+19
+00:00:39,752 --> 00:00:41,768
+In the paper,
+this reduced latency
+
+20
+00:00:41,768 --> 00:00:43,784
+by up to
+four point five
+
+21
+00:00:43,784 --> 00:00:45,800
+times compared with
+a single agent.
+
+22
+00:00:45,800 --> 00:00:47,792
+So the core
+idea is not
+
+23
+00:00:47,792 --> 00:00:49,784
+just making one
+bigger model. It
+
+24
+00:00:49,784 --> 00:00:51,776
+is making a
+model that can
+
+25
+00:00:51,776 --> 00:00:53,768
+divide work, coordinate
+specialists, and use
+
+26
+00:00:53,768 --> 00:00:55,760
+text and vision together.
+
+27
+00:00:55,760 --> 00:00:58,133
+If you'd like
+to explore the
+
+28
+00:00:58,133 --> 00:01:00,507
+research yourself, read
+more at arxiv.org.
+
+29
+00:01:00,507 --> 00:01:02,880
+The full paper
+is linked in
+
+30
+00:01:02,880 --> 00:01:05,253
+the description. Click
+subscribe to follow
+
+31
+00:01:05,253 --> 00:01:07,627
+Explain This Paper
+for more simple
+
+32
+00:01:07,627 --> 00:01:10,000
+machine learning breakdowns.
