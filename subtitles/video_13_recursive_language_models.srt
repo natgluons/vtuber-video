@@ -1,0 +1,138 @@
+1
+00:00:00,050 --> 00:00:00,982
+What if
+an AI could
+
+2
+00:00:01,012 --> 00:00:02,320
+read one hundred
+times more
+
+3
+00:00:02,350 --> 00:00:04,660
+text than its context
+window allows?
+
+4
+00:00:05,252 --> 00:00:06,772
+Normally,
+when you feed
+
+5
+00:00:06,802 --> 00:00:08,836
+a language model
+millions of words,
+
+6
+00:00:09,214 --> 00:00:11,147
+its memory
+degrades and accuracy
+
+7
+00:00:11,176 --> 00:00:12,124
+drops fast.
+
+8
+00:00:12,476 --> 00:00:13,747
+Bigger prompts
+alone do
+
+9
+00:00:13,776 --> 00:00:14,812
+not fix this.
+
+10
+00:00:15,395 --> 00:00:18,930
+MIT researchers introduced
+Recursive Language Models.
+
+11
+00:00:19,245 --> 00:00:20,690
+Instead of stuffing
+everything
+
+12
+00:00:20,720 --> 00:00:22,665
+into one
+prompt, the model
+
+13
+00:00:22,695 --> 00:00:24,392
+keeps the giant
+text outside,
+
+14
+00:00:24,720 --> 00:00:26,492
+inside a Python
+environment.
+
+15
+00:00:27,063 --> 00:00:28,623
+Then it writes
+code to search,
+
+16
+00:00:28,926 --> 00:00:30,273
+filter, and slice
+
+17
+00:00:30,338 --> 00:00:31,660
+only the
+pieces it needs,
+
+18
+00:00:32,088 --> 00:00:34,033
+recursively calling
+copies of itself
+
+19
+00:00:34,063 --> 00:00:35,283
+on each
+chunk before
+
+20
+00:00:35,313 --> 00:00:36,373
+merging the answers.
+
+21
+00:00:37,004 --> 00:00:38,612
+In tests,
+this scaled
+
+22
+00:00:38,642 --> 00:00:39,874
+up to one
+hundred times
+
+23
+00:00:39,904 --> 00:00:42,074
+beyond native context
+limits and beat
+
+24
+00:00:42,104 --> 00:00:44,214
+standard
+models at similar cost.
+
+25
+00:00:44,832 --> 00:00:45,702
+The full paper
+
+26
+00:00:45,732 --> 00:00:47,242
+is linked
+in the description.
+
+27
+00:00:47,570 --> 00:00:49,964
+Click subscribe to follow
+ExplainThisPaper
+
+28
+00:00:49,994 --> 00:00:51,927
+for more simple
+AI and machine
+
+29
+00:00:51,957 --> 00:00:53,004
+learning breakdowns.

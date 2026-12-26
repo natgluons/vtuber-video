@@ -1,0 +1,138 @@
+1
+00:00:00,075 --> 00:00:01,858
+If you had one
+hundred AI agents,
+
+2
+00:00:01,888 --> 00:00:03,520
+should they work
+alone, or as
+
+3
+00:00:03,550 --> 00:00:04,610
+one giant team?
+
+4
+00:00:05,215 --> 00:00:07,650
+Surprisingly,
+neither scales well.
+
+5
+00:00:07,940 --> 00:00:09,635
+Running one
+hundred solo agents
+
+6
+00:00:09,665 --> 00:00:10,950
+hits a ceiling
+fast,
+
+7
+00:00:11,252 --> 00:00:12,972
+while cramming
+everyone into one
+
+8
+00:00:13,002 --> 00:00:15,038
+huge team kills
+diversity.
+
+9
+00:00:15,635 --> 00:00:17,018
+A new paper
+proposes
+
+10
+00:00:17,048 --> 00:00:18,470
+Parallel Agent Teams.
+
+11
+00:00:18,798 --> 00:00:20,255
+Split your
+budget into ten
+
+12
+00:00:20,285 --> 00:00:22,582
+small collaborating teams
+running in parallel,
+
+13
+00:00:22,935 --> 00:00:24,445
+then keep the winning
+answer.
+
+14
+00:00:25,084 --> 00:00:26,357
+Here
+is why it works.
+
+15
+00:00:26,684 --> 00:00:28,120
+Inside each team,
+
+16
+00:00:28,260 --> 00:00:30,294
+collaboration raises
+average quality.
+
+17
+00:00:30,634 --> 00:00:34,394
+Across teams, independence
+keeps exploration diverse,
+
+18
+00:00:34,760 --> 00:00:36,204
+giving the verifier
+stronger
+
+19
+00:00:36,234 --> 00:00:37,320
+peaks to pick
+from.
+
+20
+00:00:37,928 --> 00:00:40,675
+Across twelve hard
+coding and proof tasks,
+
+21
+00:00:40,952 --> 00:00:42,898
+parallel teams
+beat solo agents
+
+22
+00:00:42,928 --> 00:00:44,000
+on ten
+of twelve,
+
+23
+00:00:44,465 --> 00:00:45,660
+even matching frontier
+
+24
+00:00:45,690 --> 00:00:47,175
+models at equal
+cost.
+
+25
+00:00:47,784 --> 00:00:48,654
+The full paper
+
+26
+00:00:48,684 --> 00:00:50,194
+is linked
+in the description.
+
+27
+00:00:50,522 --> 00:00:52,916
+Click subscribe to follow
+ExplainThisPaper
+
+28
+00:00:52,946 --> 00:00:54,879
+for more simple
+AI and machine
+
+29
+00:00:54,909 --> 00:00:55,957
+learning breakdowns.
