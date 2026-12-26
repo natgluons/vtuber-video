@@ -7,18 +7,11 @@ __pycache__/
 */__pycache__/
 *.pyc
 
-# Heavy / regenerable artifacts
-models/
+# Scratch / temporary render files
 media/
 tmp/
 
-# Rendered outputs are large; keep the repo source-only by default.
-# (Remove this line if you want to version the final deliverables.)
-output/
-
-# Regenerable audio scratch (build scripts recreate these under audio/)
-audio/
-
-# Working files
-sample_voice.mpeg
-instructions.txt
+# Rendered media (large binary files — remove lines below if you want to commit them to Git)
+videos/*.mp4
+audio/*.wav
+audio/*.mp3
