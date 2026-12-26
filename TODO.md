@@ -2,7 +2,7 @@
 
 ## 1. Repository Cleanup & Organization
 - [x] Clean up legacy build folders (`output/`, `script/`, `docs/`, `media/`, `models/`, starter notebook)
-- [x] Standardize folder layout to `assets/`, `scripts/`, `videos/`, `subtitles/`, `audio/`
+- [x] Standardize folder layout to `assets/`, `scripts/`, `videos-clean/`, `videos-subtitled/`, `subtitles/`, `audio/`
 - [x] Rename all completed deliverables to `video_[number]_[topic]` convention (`video_4` through `video_12`)
 - [x] Extract missing audio track for `video_10_basic_learning_models_architecture`
 - [x] Create `scripts/trending_topics.md` with curated 2026 AI development video ideas
@@ -28,5 +28,5 @@
 - [ ] Generate remaining deliverables once VTuber sprites are ready:
   - `audio/video_13_recursive_language_models.wav` (45–60s, deep female Ava voice)
   - `subtitles/video_13_recursive_language_models.srt` (and append breakdown to script)
-  - `videos/video_13_recursive_language_models_clean.mp4` (1080x1920, VTuber animated, Subscribe CTA at -5s)
-  - `videos/video_13_recursive_language_models_subtitled.mp4` (with burned-in subtitles)
+  - `videos-clean/video_13_recursive_language_models_clean.mp4` (1080x1920, VTuber animated, Subscribe CTA at -5s)
+  - `videos-subtitled/video_13_recursive_language_models_subtitled.mp4` (with burned-in subtitles)

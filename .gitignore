@@ -12,6 +12,7 @@ media/
 tmp/
 
 # Rendered media (large binary files — remove lines below if you want to commit them to Git)
-videos/*.mp4
+videos-clean/*.mp4
+videos-subtitled/*.mp4
 audio/*.wav
 audio/*.mp3
