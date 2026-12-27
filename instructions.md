@@ -1,19 +1,19 @@
-# ExplainThisPaper — Video Production Instructions
+# ExplainThisPaper: Video Production Instructions
 
-Complete workflow, specifications, and reusable prompt for producing AI/ML explainer videos in **two formats**—**Shorts** (45–60s portrait) and **Long-form Videos** (5–8 min landscape)—with a **VTuber-style animated speaker**, **deep female English voiceover**, **clean & subtitled renders**, and **SRT captions**.
+Complete workflow, specifications, and reusable prompt for producing AI/ML explainer videos in **two formats**: **Shorts** (45-60s portrait) and **Long-form Videos** (5-8 min landscape), with a **VTuber-style animated speaker**, **deep female English voiceover**, and **SRT captions**.
 
 ---
 
 ## Video Formats
 
-Every project uses the **exact same workflow, voice, VTuber speaker, naming convention, and deliverables**—only the duration, aspect ratio, and script length differ by format:
+Every project uses the **exact same workflow, voice, VTuber speaker, naming convention, and deliverables**; only the duration, aspect ratio, subtitle burn-in, and script length differ by format:
 
-| Format | Duration | Resolution & Aspect Ratio | Script Length (~145–160 WPM) | Video Output Folder & Subtitles | Layout Notes |
+| Format | Duration | Resolution & Aspect Ratio | Script Length (~145-160 WPM) | Video Output Folder & Subtitles | Layout Notes |
 | --- | --- | --- | --- | --- | --- |
-| **1. Shorts** | **45–60 seconds** | Portrait `1080x1920` (9:16) | ~115–150 words | `videos-potrait/` (**burned-in subtitles**) | Visual diagrams in upper/middle safe zone; VTuber starts centered on hook, hides for dense graphs, returns for reactions & outro |
-| **2. Videos** | **5–8 minutes** | Landscape `1920x1080` (16:9) | ~750–1,250 words | `videos-landscape/` (**NO burned-in subtitles** — use the `.srt` file) | VTuber appears large & centered in the middle for the hook, disappears for slides/graphs, reappears as a smaller bottom-right explainer avatar, disappears intermittently on slide/graph changes, and returns at the end |
+| **1. Shorts** | **45-60 seconds** | Portrait `1080x1920` (9:16) | ~115-150 words | `videos-potrait/` (**burned-in subtitles**) + `thumbnails/` (Portrait `1080x1920` PNG) | Visual diagrams in upper/middle safe zone; VTuber starts centered on hook, hides for dense graphs, returns for reactions & outro |
+| **2. Videos** | **5-8 minutes** | Landscape `1920x1080` (16:9) | ~750-1,250 words | `videos-landscape/` (**NO burned-in subtitles**; use the `.srt` file) + `thumbnails/` (Landscape `1280x720` PNG) | VTuber appears large & centered in the middle for the hook, disappears for slides/graphs, reappears as a smaller bottom-right explainer avatar, disappears intermittently on slide/graph changes, and returns at the end |
 
-All other rules (deep female English Ava voice, smooth dynamic VTuber animation with multi-viseme lip-sync, paper link, Subscribe button 5s before the end, 1 SRT + 1 audio + 1 script, and updating `scripts/trending_topics.md` after every video) are identical for both formats.
+All other rules (deep female English Ava voice, smooth dynamic VTuber animation with multi-viseme lip-sync, paper link, Subscribe button 5s before the end, 1 SRT + 1 audio + 1 script, no em dashes, and updating `scripts/trending_topics.md` after every video) are identical for both formats.
 
 ---
 
@@ -22,7 +22,8 @@ All other rules (deep female English Ava voice, smooth dynamic VTuber animation 
 Keep this repository clean. It should contain **only** these directories and docs:
 
 ```text
-manim-video/
+vtuber-video/
+├── README.md                              # Channel homepage & links
 ├── instructions.md                        # Master instructions & prompt (read this first)
 ├── TODO.md                                # Active setup & production checklist
 ├── assets/
@@ -31,9 +32,11 @@ manim-video/
 │   ├── trending_topics.md                 # Brainstormed trending AI topics & backlog
 │   └── video_[number]_[topic].md          # Script, paper link, expression cues & summary
 ├── videos-landscape/
-│   └── video_[number]_[topic]_clean.mp4       # Landscape 5–8 min videos (NO burned-in subtitles)
+│   └── video_[number]_[topic]_clean.mp4       # Landscape 5-8 min videos (NO burned-in subtitles)
 ├── videos-potrait/
-│   └── video_[number]_[topic]_subtitled.mp4   # Portrait 45–60s Shorts (WITH burned-in subtitles)
+│   └── video_[number]_[topic]_subtitled.mp4   # Portrait 45-60s Shorts (WITH burned-in subtitles)
+├── thumbnails/
+│   └── video_[number]_[topic].png             # Portrait 1080x1920 (Shorts) or Landscape 1280x720 (Videos)
 ├── subtitles/
 │   └── video_[number]_[topic].srt         # Word-aligned SRT subtitle file
 └── audio/
@@ -48,18 +51,20 @@ Every deliverable for a video MUST share the exact same base name:
 video_[number]_[topic]
 ```
 
-- `[number]`: Next sequential integer (e.g., `13`, `14`, `15` — check `scripts/trending_topics.md` for the latest number).
+- `[number]`: Next sequential integer (e.g., `13`, `14`, `15`; check `scripts/trending_topics.md` for the latest number).
 - `[topic]`: Concise `snake_case` topic slug (e.g., `recursive_language_models`).
-- Example for a Portrait Short (`video_16_diffusion_speculative_decoding`):
-  - Script: `scripts/video_16_diffusion_speculative_decoding.md`
-  - Video (burned-in subtitles): `videos-potrait/video_16_diffusion_speculative_decoding_subtitled.mp4`
-  - Subtitle: `subtitles/video_16_diffusion_speculative_decoding.srt`
-  - Audio: `audio/video_16_diffusion_speculative_decoding.wav`
-- Example for a Landscape 5–8 min Video (`video_15_llm_agent_verification_gap`):
-  - Script: `scripts/video_15_llm_agent_verification_gap.md`
-  - Video (no burned-in subtitles): `videos-landscape/video_15_llm_agent_verification_gap_clean.mp4`
-  - Subtitle: `subtitles/video_15_llm_agent_verification_gap.srt`
-  - Audio: `audio/video_15_llm_agent_verification_gap.wav`
+- Example for a Portrait Short (`video_17_diffusion_speculative_decoding`):
+  - Script: `scripts/video_17_diffusion_speculative_decoding.md`
+  - Video (burned-in subtitles): `videos-potrait/video_17_diffusion_speculative_decoding_subtitled.mp4`
+  - Thumbnail (portrait `1080x1920`): `thumbnails/video_17_diffusion_speculative_decoding.png`
+  - Subtitle: `subtitles/video_17_diffusion_speculative_decoding.srt`
+  - Audio: `audio/video_17_diffusion_speculative_decoding.wav`
+- Example for a Landscape 5-8 min Video (`video_16_hidden_chain_of_thought_safety`):
+  - Script: `scripts/video_16_hidden_chain_of_thought_safety.md`
+  - Video (no burned-in subtitles): `videos-landscape/video_16_hidden_chain_of_thought_safety_clean.mp4`
+  - Thumbnail (landscape `1280x720`): `thumbnails/video_16_hidden_chain_of_thought_safety.png`
+  - Subtitle: `subtitles/video_16_hidden_chain_of_thought_safety.srt`
+  - Audio: `audio/video_16_hidden_chain_of_thought_safety.wav`
 
 ---
 
@@ -67,16 +72,20 @@ video_[number]_[topic]
 
 Every new video follows these exact steps:
 
-### Step 1 — Read Instructions & Pick/Brainstorm Topic
+### Step 1: Read Instructions & Pick/Brainstorm Topic
 1. Read `instructions.md` and `scripts/trending_topics.md`.
 2. Brainstorm or search for a **new trending topic in AI/ML development** (prefer recent arXiv papers or breakthroughs not yet covered in `scripts/`).
 3. Find **one primary research paper** (verify exact title, authors, and direct URL such as `https://arxiv.org/abs/...`).
 4. Add the new idea to `scripts/trending_topics.md` (or mark an existing idea as `In Progress`).
 
-### Step 2 — Write the Script (`scripts/video_[number]_[topic].md`)
-Match the spoken word count to the chosen format at natural speaking pace (~145–160 WPM):
-- **Shorts (45–60s portrait):** **115–150 words** — tight 5-beat pacing (Hook 0–5s → Problem 5–15s → Core Paper Idea 15–38s → Result 38–50s → Outro/CTA 50–60s).
-- **Videos (5–8 min landscape):** **750–1,250 words** — deeper walkthrough (Hook & Motivation → Background/Problem → Architecture/Method Step-by-Step → Walkthrough Example → Experiments, Benchmarks & Limitations → Takeaways & Outro/CTA).
+### Step 2: Write the Script (`scripts/video_[number]_[topic].md`)
+Match the spoken word count to the chosen format at natural speaking pace (~145-160 WPM):
+- **Shorts (45-60s portrait):** **115-150 words**, tight 5-beat pacing (Hook 0-5s -> Problem 5-15s -> Core Paper Idea 15-38s -> Result 38-50s -> Outro/CTA 50-60s).
+- **Videos (5-8 min landscape):** **750-1,250 words**, deeper walkthrough (Hook & Motivation -> Background/Problem -> Architecture/Method Step-by-Step -> Walkthrough Example -> Experiments, Benchmarks & Limitations -> Takeaways & Outro/CTA).
+
+**Writing Style Rules (Strict):**
+- **NEVER use em dashes** anywhere in scripts, titles, descriptions, on-screen visual labels, or subtitles. Use commas, periods, colons, or parentheses instead.
+- Keep sentences crisp, natural, and easy to speak aloud.
 
 Required ending for **both** formats:
 > `"The full paper is linked in the description. Click subscribe to follow ExplainThisPaper for more simple AI and machine learning breakdowns."`
@@ -93,17 +102,17 @@ Description:
 
 Other info:
 - ID: video_[number]_[topic]
-- Format: <Shorts (45–60 seconds, Portrait 1080x1920, 9:16) | Video (5–8 minutes, Landscape 1920x1080, 16:9)>
+- Format: <Shorts (45-60 seconds, Portrait 1080x1920, 9:16) | Video (5-8 minutes, Landscape 1920x1080, 16:9)>
 - Voice: Default Deep Female English (en-US-AvaMultilingualNeural, --pitch="-14Hz" --rate="+0%")
 ```
 
 Followed by:
-- Full script paragraphs
-- Beat-by-beat visual & VTuber expression cues (`[neutral]`, `[happy]`, `[thinking]`, `[surprised]`, `[head_shake]`, `[nod]`)
+- Full script paragraphs (zero em dashes)
+- Beat-by-beat visual & VTuber direction (staging, motion cues like `[head_shake]`, `[nod]`, and natural `neutral` 7-viseme speaking)
 - After audio/SRT generation, append the **Caption / Minutes Breakdown** (SRT cue list) for easy YouTube description copy-pasting.
 
-### Step 3 — Generate Deep Female English Voiceover (`audio/video_[number]_[topic].wav`)
-- **Voice Style:** Deep, warm, confident **female voice in English** (locked default: **Ava** — reference sample at `audio/example_deep_female_ava.mp3`).
+### Step 3: Generate Deep Female English Voiceover (`audio/video_[number]_[topic].wav`)
+- **Voice Style:** Deep, warm, confident **female voice in English** (locked default: **Ava**, reference sample at `audio/example_deep_female_ava.mp3`).
 - **Engine:** `edge-tts` (free Microsoft neural TTS, installed via `python3 -m pip install --user edge-tts`).
 - **Default Voice Command:**
   ```bash
@@ -114,52 +123,59 @@ Followed by:
   ```bash
   ffmpeg -y -i audio/video_[number]_[topic].mp3 -ar 48000 -ac 1 audio/video_[number]_[topic].wav
   ```
-- Verify total audio duration matches the target format (`ffprobe`): **45–60 seconds** for Shorts, or **5–8 minutes** for Videos. Tighten or expand the script if outside that range.
+- Verify total audio duration matches the target format (`ffprobe`): **45-60 seconds** for Shorts, or **5-8 minutes** for Videos. Tighten or expand the script if outside that range.
 
-### Step 4 — Generate Subtitle File (`subtitles/video_[number]_[topic].srt`)
-- Generate accurately timed SRT captions (2–6 words per cue, max 2 lines, natural phrase breaks — avoid splitting articles/prepositions awkwardly).
-- Use `edge-tts --write-subtitles` or Whisper word-level alignment mapped back to exact script spelling/punctuation.
+### Step 4: Generate Subtitle File (`subtitles/video_[number]_[topic].srt`)
+- Generate accurately timed SRT captions (2-6 words per cue for Shorts, 5-10 words for Landscape, max 2 lines, natural phrase breaks, zero em dashes, and avoid splitting articles/prepositions awkwardly).
+- Use `edge-tts` WordBoundary alignment mapped back to exact script spelling/punctuation.
 - Save to `subtitles/video_[number]_[topic].srt`.
 
-### Step 5 — Create Video With VTuber Speaker (`videos-potrait/` or `videos-landscape/`)
+### Step 5: Create Video With VTuber Speaker (`videos-potrait/` or `videos-landscape/`)
 - **Format:**
-  - **Shorts (`videos-potrait/`):** Portrait `1080x1920` (9:16), **45–60 seconds**, `30` or `60` fps, dark modern background (`#10121A`), **WITH burned-in subtitles**.
-  - **Videos (`videos-landscape/`):** Landscape `1920x1080` (16:9), **5–8 minutes**, `30` or `60` fps, dark modern background (`#10121A`), **NO burned-in subtitles** (YouTube uses the `.srt` file directly).
+  - **Shorts (`videos-potrait/`):** Portrait `1080x1920` (9:16), **45-60 seconds**, `30` or `60` fps, dark modern background (`#10121A`), **WITH burned-in subtitles**.
+  - **Videos (`videos-landscape/`):** Landscape `1920x1080` (16:9), **5-8 minutes**, `30` or `60` fps, dark modern background (`#10121A`), **NO burned-in subtitles** (YouTube uses the `.srt` file directly).
 - **VTuber Speaker Animation, Mouth Movement & Dynamic Presence (`assets/vtuber-assets/`):**
   Animate the avatar cleanly so it feels alive, expressive, and never distracting:
   - **Dynamic Staging & Size Variation (Not Always On Screen):**
     1. **Hook (Center Stage):** Show the avatar **large and centered in the middle** of the frame for the opening hook to connect with the viewer.
-    2. **Slide/Graph Transitions:** Smoothly slide/fade her **out** (~0.45–0.55 s cubic ease) when transitioning into dense graphs, charts, or slide changes so the visuals get full focus.
+    2. **Slide/Graph Transitions:** Smoothly slide/fade her **out** (~0.45-0.55 s cubic ease) when transitioning into dense graphs, charts, or slide changes so the visuals get full focus.
     3. **Explainer Mode (Smaller Bottom-Right):** Reintroduce her as a **smaller avatar in the bottom-right corner** while explaining slides, **hiding her again intermittently** on slide/graph transitions for pacing variety.
     4. **Outro Return:** Smoothly bring her back at the end for the closing takeaway and **Subscribe CTA**.
-  - **Rich Multi-Viseme Mouth Movement:** Use all mouth-shape sprites (`neutral_closed.png`, `neutral_open_small.png`, `neutral_open.png`, `neutral_open_large.png`, `neutral_open_i.png`, `neutral_open_o.png`, `neutral_open_u.png`) driven by spoken word vowel/phoneme cues + audio RMS energy (with smooth ~70–90 ms transition damping so mouth movement is lively and natural, never stiff or flickering).
-  - **Natural, Restrained Expressions (Do Not Overdo Reactions):**
-    - **Default / Majority of Screen Time:** Use mostly **`neutral`** (with full 7-shape viseme lip-sync), **`thinking`** (`thinking_closed` / `thinking_open`) for analytical points, **`happy_closed`** for subtle warm moments/pauses, and **`blink`** (`blink.png`) **occasionally—not too often** (e.g., ~115 ms once every 6–8 seconds).
-    - **Rare Accent Expressions (Only When Truly Earned):**
-      - **`surprised`:** Only for a genuine "wow" moment—use **once** and hold smoothly for ~2–3 seconds (never repeat over and over).
-      - **`happy_open`:** Only when something is genuinely exciting (brief).
-      - **`laughing`:** Only when something is genuinely funny (rare).
-  - **Smooth, Controlled Body Motion:** Keep movements gently damped—subtle breathing (±2.5–3.5 px vertical, 1.000–1.005 scale), light head sway (±1°–1.5° around the neck pivot), subtle emphasis nods (±5–6 px, ±1.5°), and restrained head-shakes (±7–9 px horizontal, ±2.4° tilt) on "myth / problem" beats.
+  - **Rich Multi-Viseme Mouth Movement:** Use all mouth-shape sprites (`neutral_closed.png`, `neutral_open_small.png`, `neutral_open.png`, `neutral_open_large.png`, `neutral_open_i.png`, `neutral_open_o.png`, `neutral_open_u.png`, `thinking_closed.png`, `thinking_open.png`) driven by spoken word vowel/phoneme cues + audio RMS energy (with smooth ~70-90 ms transition damping so mouth movement is lively and natural, never stiff or flickering).
+  - **Lively, Natural Expressions (Engaging, Never Stiff or Stuck):**
+    - Vary expressions naturally so the avatar feels expressive and fun rather than monotonous: for example, open the hook with a very brief, natural **`surprised`** flash (~0.3-0.45s max) and flow straight into **`neutral`** (with full 7-shape viseme lip-sync) to explain the core concept (no forced happy face right after shocked).
+    - Sprinkle in occasional brief **smiles** (`happy_closed` / `happy_open`, ~0.3-0.45s max) and brief **`thinking_closed` / `thinking_open`** beats (~0.4-0.55s max) so the speaker stays lively without ever holding a shocked or smiling face for too long.
+    - Keep **`blink`** (`blink.png`) **occasional, not too often** (e.g., ~115 ms once every 6-8 seconds), never hold `surprised` or `happy` for ~1s+ while speaking, and settle into **`happy_closed`** once she finishes speaking at the end.
+  - **Dynamic, Context-Synced Visuals & Graphs (Never Stagnant or Premature):**
+    - Every graph, chart, diagram, card, and annotation MUST **appear right when its exact concept or number is spoken in the narration, never before that**. Use exact WordBoundary timestamps so each bar, curve segment, arrow, token block, or callout triggers on cue.
+    - Keep graphs and diagrams **actively visualized, never stagnant**: continuously animate data drawing in (curves tracing left-to-right, bars rising smoothly, tokens/packets flowing along pipelines, active element highlights/pulses, moving playheads, and progressive stage reveals) so the screen feels alive while the narrator explains each point.
+  - **Lively, Playfully Shakey Body & Head Motion:** Keep movements noticeably lively and expressive (slightly more energetic and shakey than minimal static sway, while still smoothly damped so viewers stay focused): bouncy breathing & speech-driven bob (±4.5-6.5 px vertical, 1.000-1.010 scale), lively head sway and conversational tilt (±2.2°-3.2° around the neck pivot, ±4-5.5 px horizontal drift), expressive emphasis nods (±8-10 px, ±2.5°), and punchy head-shakes (±11-13 px horizontal, ±3.5° tilt) on "myth / problem" beats.
 - **Paper Link & Outro Card:**
   - Show the paper title, authors, and URL/arXiv ID cleanly near the end.
   - **Subscribe Button:** Reveal an animated red/accent **Subscribe** button **5 seconds before the end of the video**.
-- **Export Video (format-dependent):**
-  - **Shorts (45–60s portrait):** Export to `videos-potrait/video_[number]_[topic]_subtitled.mp4` (with audio + burned-in subtitles).
-  - **Videos (5–8 min landscape):** Export to `videos-landscape/video_[number]_[topic]_clean.mp4` (with audio, **NO burned-in subtitles**).
+- **Export Video & Always Create Thumbnail (`thumbnails/video_[number]_[topic].png`):**
+  - **Shorts (45-60s portrait):** Export video to `videos-potrait/video_[number]_[topic]_subtitled.mp4` (with audio + burned-in subtitles), and create a **portrait `1080x1920`** thumbnail at `thumbnails/video_[number]_[topic].png`.
+  - **Videos (5-8 min landscape):** Export video to `videos-landscape/video_[number]_[topic]_clean.mp4` (with audio, **NO burned-in subtitles**), and create a **landscape `1280x720`** thumbnail at `thumbnails/video_[number]_[topic].png`.
+  - **Thumbnail Design Rules (Always Check Previous Thumbnails First):**
+    - Always inspect recent thumbnails in `thumbnails/` before designing the new one so every thumbnail feels fresh and **variative** (never repeat the exact same template back-to-back).
+    - **Does NOT always have to include the VTuber avatar:** alternate naturally between pure-graphic/diagram thumbnails (bold headline + crisp graph/diagram/comparison card) and avatar thumbnails.
+    - Vary layout (avatar left, right, bottom-center, or omitted), color accents, visual props (line graphs, bar charts, versus splits, loops, architecture grids, terminal cards), and avatar expressions (`thinking`, `neutral`, `surprised`, `happy_closed`, etc.).
+    - Keep main headline text large, high-contrast, readable at mobile size, and with **zero em dashes**.
 
-### Step 6 — Update `scripts/trending_topics.md` & Final Verification Checklist
+### Step 6: Update `scripts/trending_topics.md` & Final Verification Checklist
 **Always update `scripts/trending_topics.md` after every video is created:**
 1. Move the finished video out of the active backlog and add it to the **Completed Videos Archive** table.
 2. Increment `Next available video number`.
-3. Keep fresh ideas in **both** backlog tracks (**Option A: 45–60s Shorts Ideas** and **Option B: 5–8 min Long-Form Video Ideas** — two distinct options, one suited for a quick Short and one for a deeper explanation, noting that any topic can be adapted to either format).
+3. Keep fresh ideas in **both** backlog tracks (**Option A: 45-60s Shorts Ideas** and **Option B: 5-8 min Long-Form Video Ideas**, two distinct options: one suited for a quick Short and one for a deeper explanation, noting that any topic can be adapted to either format).
 
 Before finishing any video, verify all required files exist and match `video_[number]_[topic]`:
-- [ ] `scripts/video_[number]_[topic].md` (plain-text `Title:`, `Description:`, and `Other info:` with no bold and no `Word Count`/`Status` lines, full script, and caption breakdown)
-- [ ] `audio/video_[number]_[topic].wav` (deep female Ava voice, 45–60s for Shorts / 5–8 min for Videos)
-- [ ] `subtitles/video_[number]_[topic].srt` (cleanly synced SRT)
+- [ ] `scripts/video_[number]_[topic].md` (plain-text `Title:`, `Description:`, and `Other info:` with no bold, no `Word Count`/`Status` lines, zero em dashes, full script, and caption breakdown)
+- [ ] `audio/video_[number]_[topic].wav` (deep female Ava voice, 45-60s for Shorts / 5-8 min for Videos)
+- [ ] `subtitles/video_[number]_[topic].srt` (cleanly synced SRT, zero em dashes)
 - [ ] Video file in the matching folder:
-  - Shorts: `videos-potrait/video_[number]_[topic]_subtitled.mp4` (`1080x1920`, 45–60s, burned-in subtitles)
-  - Landscape Video: `videos-landscape/video_[number]_[topic]_clean.mp4` (`1920x1080`, 5–8 min, **no burned-in subtitles**)
+  - Shorts: `videos-potrait/video_[number]_[topic]_subtitled.mp4` (`1080x1920`, 45-60s, burned-in subtitles)
+  - Landscape Video: `videos-landscape/video_[number]_[topic]_clean.mp4` (`1920x1080`, 5-8 min, **no burned-in subtitles**)
+- [ ] Thumbnail: `thumbnails/video_[number]_[topic].png` (Portrait `1080x1920` for Shorts, Landscape `1280x720` for Videos; variative vs. previous thumbnails, avatar optional, zero em dashes)
 - [ ] `scripts/trending_topics.md` updated (finished video archived, next video number incremented, Shorts + Long-form options kept fresh).
 
 ---
@@ -172,19 +188,20 @@ Use this prompt whenever you want an AI agent to produce the next video end-to-e
 Read /Users/natasha/coding-projects/manim-video/instructions.md and /Users/natasha/coding-projects/manim-video/scripts/trending_topics.md first.
 
 Then create the next video following the full workflow:
-- **Format:** `[SHORTS (45-60s portrait 1080x1920) | VIDEO (5-8 min landscape 1920x1080)]`
-- **Topic (optional):** `[OPTIONAL TOPIC — otherwise pick the top unproduced idea from scripts/trending_topics.md]`
+- Format: [SHORTS (45-60s portrait 1080x1920) | VIDEO (5-8 min landscape 1920x1080)]
+- Topic (optional): [OPTIONAL TOPIC, otherwise pick the top unproduced idea from scripts/trending_topics.md]
 
 Steps:
 1. Research and brainstorm a new trending topic in AI development (or use the topic above). Find one real, verifiable research paper for it and include its exact title, authors, and link.
-2. Assign the next sequential filename stem using the format `video_[number]_[topic]` and write the complete script (~115–150 words for Shorts, or ~750–1,250 words for a 5–8 min Video) with VTuber expression/motion cues to `scripts/video_[number]_[topic].md`, starting with the plain-text `Title:`, `Description:`, and `Other info:` sections (no bold formatting, and do NOT include Word Count or Status lines).
+2. Assign the next sequential filename stem using the format `video_[number]_[topic]` and write the complete script (~115-150 words for Shorts, or ~750-1,250 words for a 5-8 min Video) with VTuber expression/motion cues to `scripts/video_[number]_[topic].md`, starting with the plain-text `Title:`, `Description:`, and `Other info:` sections (no bold formatting, do NOT include Word Count or Status lines, and NEVER use em dashes anywhere in scripts, titles, descriptions, visuals, or subtitles).
 3. End the narration with:
    "The full paper is linked in the description. Click subscribe to follow ExplainThisPaper for more simple AI and machine learning breakdowns."
-4. Generate the voiceover audio using the default deep female English voice (`edge-tts` `en-US-AvaMultilingualNeural` with `--pitch="-14Hz" --rate="+0%"`, reference in `audio/example_deep_female_ava.mp3`) and save it to `audio/video_[number]_[topic].wav`. Verify total duration matches the chosen format (45–60s for Shorts, 5–8 min for Videos).
-5. Generate the synced subtitle file `subtitles/video_[number]_[topic].srt` and append the caption/minutes breakdown to `scripts/video_[number]_[topic].md`.
-6. Create the video in the chosen format (45–60s portrait `1080x1920` for Shorts, or 5–8 min landscape `1920x1080` for Videos), combining clear visual diagrams with a smoothly animated VTuber speaker built from `assets/vtuber-assets/`. Start with the avatar large and centered in the middle for the hook, smoothly hide her on slide/graph transitions, bring her back as a smaller bottom-right explainer avatar (hiding her intermittently for dense slides/graphs), and bring her back at the end. Use all multi-viseme mouth shapes (`neutral_open_small`, `neutral_open`, `neutral_open_large`, `neutral_open_i`, `neutral_open_o`, `neutral_open_u`) synced to words/audio. Keep expressions natural: mostly `neutral`, `thinking`, subtle `happy_closed`, and occasional blinking (every 6–8s, not too often); use `surprised` at most once for a genuine "wow" moment (held 2–3s, never repeated), and use `happy_open` (exciting) or `laughing` (funny) only rarely. Keep body/head motion gently damped, and reveal a Subscribe button 5 seconds before the end.
-7. Export the video into the matching folder:
-   - **Shorts (45–60s portrait):** `videos-potrait/video_[number]_[topic]_subtitled.mp4` (with burned-in subtitles).
-   - **Videos (5–8 min landscape):** `videos-landscape/video_[number]_[topic]_clean.mp4` (**NO burned-in subtitles** — subtitles live in `subtitles/`).
+4. Generate the voiceover audio using the default deep female English voice (`edge-tts` `en-US-AvaMultilingualNeural` with `--pitch="-14Hz" --rate="+0%"`, reference in `audio/example_deep_female_ava.mp3`) and save it to `audio/video_[number]_[topic].wav`. Verify total duration matches the chosen format (45-60s for Shorts, 5-8 min for Videos).
+5. Generate the synced subtitle file `subtitles/video_[number]_[topic].srt` (zero em dashes) and append the caption/minutes breakdown to `scripts/video_[number]_[topic].md`.
+6. Create the video in the chosen format (45-60s portrait `1080x1920` for Shorts, or 5-8 min landscape `1920x1080` for Videos), combining lively, dynamic visual diagrams and graphs (zero em dashes) with a smoothly animated VTuber speaker built from `assets/vtuber-assets/`. Make sure graphs and visuals are actively animated (never stagnant) and only appear on screen right when their exact context or number is being spoken, never before that (sync triggers to WordBoundary timestamps). Start with the avatar large and centered in the middle for the hook, smoothly hide her on slide/graph transitions, bring her back as a smaller bottom-right explainer avatar (hiding her intermittently for dense slides/graphs), and bring her back at the end. Use all multi-viseme mouth shapes (`neutral_open_small`, `neutral_open`, `neutral_open_large`, `neutral_open_i`, `neutral_open_o`, `neutral_open_u`, `thinking_closed`, `thinking_open`) synced to words/audio. Keep expressions lively and natural so it never feels boring: for example, start the hook with a very brief `surprised` flash (~0.3-0.45s max) and flow straight into `neutral` 7-viseme lip-sync to explain (no happy face right after shocked), add brief `thinking_closed`/`thinking_open` accents and occasional short natural smiles (~0.3-0.45s max on upbeat/outro moments, never held too long), keep blinking occasional (every 6-8s, not too often), and settle into `happy_closed` after speech finishes at the end. Keep body/head motion lively and slightly shakey/bouncy (more expressive sway, speech bob, nods, and head-shakes while staying smooth), and reveal a Subscribe button 5 seconds before the end.
+7. Export the video and always create a matching thumbnail in `thumbnails/video_[number]_[topic].png`:
+   - Shorts (45-60s portrait): `videos-potrait/video_[number]_[topic]_subtitled.mp4` (with burned-in subtitles) + Portrait `1080x1920` thumbnail.
+   - Videos (5-8 min landscape): `videos-landscape/video_[number]_[topic]_clean.mp4` (NO burned-in subtitles; subtitles live in `subtitles/`) + Landscape `1280x720` thumbnail.
+   - Before designing the thumbnail, check previous thumbnails in `thumbnails/` so the new one is variative (vary layout, color accents, visual props/graphs, and whether the VTuber avatar is included; thumbnails do not always have to include the avatar).
 8. Always update `scripts/trending_topics.md` after creating the video (move the finished topic to the Completed Archive, increment the next video number, and keep fresh Shorts and Long-Form options ready), and keep temporary/scratch files cleaned up.
 ```

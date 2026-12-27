@@ -1,0 +1,142 @@
+1
+00:00:00,075 --> 00:00:01,682
+Most language
+models write
+
+2
+00:00:01,712 --> 00:00:03,100
+one token at a time.
+
+3
+00:00:03,462 --> 00:00:04,682
+What if they
+drafted whole
+
+4
+00:00:04,712 --> 00:00:06,450
+blocks in
+parallel instead?
+
+5
+00:00:07,244 --> 00:00:08,994
+That sequential
+bottleneck makes
+
+6
+00:00:09,106 --> 00:00:09,944
+AI slow.
+
+7
+00:00:10,331 --> 00:00:12,114
+Even fast
+speculative decoders
+
+8
+00:00:12,144 --> 00:00:14,351
+like EAGLE-3
+still draft
+
+9
+00:00:14,381 --> 00:00:15,806
+one token
+after another.
+
+10
+00:00:16,571 --> 00:00:18,284
+DFlash breaks
+that bottleneck
+
+11
+00:00:18,321 --> 00:00:19,358
+with block
+diffusion.
+
+12
+00:00:19,846 --> 00:00:21,554
+First, it pulls
+hidden context
+
+13
+00:00:21,584 --> 00:00:22,521
+from the main model.
+
+14
+00:00:22,908 --> 00:00:23,346
+Next,
+
+15
+00:00:23,758 --> 00:00:25,191
+a lightweight
+diffusion model
+
+16
+00:00:25,221 --> 00:00:27,046
+drafts a full
+block of tokens
+
+17
+00:00:27,096 --> 00:00:28,721
+in a single
+forward pass.
+
+18
+00:00:29,208 --> 00:00:31,208
+Finally, the main
+model verifies
+
+19
+00:00:31,271 --> 00:00:33,328
+every token in
+parallel with zero
+
+20
+00:00:33,358 --> 00:00:34,346
+loss in quality.
+
+21
+00:00:35,140 --> 00:00:37,164
+Across coding and
+math benchmarks,
+
+22
+00:00:37,602 --> 00:00:39,572
+DFlash reaches
+over six times
+
+23
+00:00:39,602 --> 00:00:40,877
+lossless acceleration,
+
+24
+00:00:41,277 --> 00:00:42,960
+and up to
+two point five times
+
+25
+00:00:42,990 --> 00:00:45,277
+higher speedups
+than EAGLE-3.
+
+26
+00:00:46,076 --> 00:00:47,558
+The full paper
+is linked
+
+27
+00:00:47,588 --> 00:00:48,426
+in the description.
+
+28
+00:00:48,814 --> 00:00:50,271
+Click subscribe
+to follow
+
+29
+00:00:50,301 --> 00:00:51,958
+ExplainThisPaper
+for more simple
+
+30
+00:00:51,988 --> 00:00:54,188
+AI and machine
+learning breakdowns.

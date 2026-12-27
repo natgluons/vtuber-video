@@ -41,7 +41,8 @@ vtuber-video/
 │   ├── trending_topics.md # Brainstormed AI topics & video backlog (Shorts + Long-Form)
 │   └── video_*.md         # Video scripts, paper links & caption breakdowns
 ├── subtitles/             # Word-aligned SRT subtitle tracks
-├── videos-potrait/        # 45–60s Portrait Shorts (1080x1920, burned-in subtitles)
-├── videos-landscape/      # 5–8 min Landscape Videos (1920x1080, clean)
+├── thumbnails/            # Portrait (Shorts) & Landscape (Videos) YouTube thumbnails
+├── videos-potrait/        # 45-60s Portrait Shorts (1080x1920, burned-in subtitles)
+├── videos-landscape/      # 5-8 min Landscape Videos (1920x1080, clean)
 └── audio/                 # Voiceover audio tracks
 ```

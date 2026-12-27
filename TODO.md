@@ -36,7 +36,11 @@
 ## 7. Video 15 (`video_15_llm_agent_verification_gap`) — Revised
 - [x] Format: **Long-form Landscape Video** (`1920x1080`, 16:9, 7m 15s, **no burned-in subtitles**) — *Benchmark Test-Time Scaling of General LLM Agents* (`https://arxiv.org/abs/2602.18998`)
 - [x] Upgraded VTuber choreography: large centered avatar on hook → disappears for slides/graphs → smaller bottom-right explainer avatar with intermittent hide on transitions → returns at end, with full 7-shape viseme lip-sync and sparing smiles
-- [x] Output to `videos-landscape/video_15_llm_agent_verification_gap_clean.mp4`
+- [x] Output to `videos-landscape/video_15_llm_agent_verification_gap_clean.mp4` and `thumbnails/video_15_llm_agent_verification_gap.png`
 
-## 8. Next Up (`video_16`)
-- [ ] Pick Option A (45–60s Short: `diffusion_speculative_decoding`) or Option B (5–8 min Landscape Video: `hidden_chain_of_thought_safety`) from `scripts/trending_topics.md`
+## 8. Video 16 (`video_16_hidden_chain_of_thought_safety`) - Completed
+- [x] Format: **Long-form Landscape Video** (`1920x1080`, 16:9, 7m 09s, no burned-in subtitles) on *Controllable Chains of Thought Can Reveal Less, Even Without Evasion Training* (`https://arxiv.org/abs/2611.21799`)
+- [x] Output to `videos-landscape/video_16_hidden_chain_of_thought_safety_clean.mp4` and `thumbnails/video_16_hidden_chain_of_thought_safety.png` (zero em dashes, natural expressions, 7-viseme lip-sync)
+
+## 9. Next Up (`video_17`)
+- [ ] Pick Option A (45-60s Short: `diffusion_speculative_decoding`) or Option B (5-8 min Landscape Video: `terminal_bench_coding_agents`) from `scripts/trending_topics.md`
