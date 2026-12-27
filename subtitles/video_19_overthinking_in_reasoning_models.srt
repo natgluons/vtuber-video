@@ -1,0 +1,150 @@
+1
+00:00:00,088 --> 00:00:01,470
+Why did a
+reasoning AI
+
+2
+00:00:01,500 --> 00:00:02,895
+spend nine
+hundred and one
+
+3
+00:00:02,925 --> 00:00:04,308
+tokens just
+to solve two
+
+4
+00:00:04,338 --> 00:00:05,050
+plus three?
+
+5
+00:00:05,775 --> 00:00:07,570
+Researchers
+discovered a costly
+
+6
+00:00:07,600 --> 00:00:09,045
+quirk in
+reasoning models
+
+7
+00:00:09,075 --> 00:00:10,288
+called overthinking.
+
+8
+00:00:10,650 --> 00:00:13,132
+When they asked
+QwQ-32B what
+
+9
+00:00:13,162 --> 00:00:14,575
+two plus
+three equals,
+
+10
+00:00:14,988 --> 00:00:16,288
+it got five
+right away,
+
+11
+00:00:16,675 --> 00:00:18,132
+yet kept
+second-guessing itself
+
+12
+00:00:18,162 --> 00:00:20,275
+across thirteen
+redundant solutions.
+
+13
+00:00:21,040 --> 00:00:23,097
+The team solved this
+with First-Correct
+
+14
+00:00:23,127 --> 00:00:23,990
+Simplification.
+
+15
+00:00:24,440 --> 00:00:26,134
+First, they
+sample multiple
+
+16
+00:00:26,164 --> 00:00:27,127
+reasoning traces
+
+17
+00:00:27,540 --> 00:00:29,234
+and extract
+only the first
+
+18
+00:00:29,264 --> 00:00:31,027
+complete,
+correct solution.
+
+19
+00:00:31,402 --> 00:00:33,460
+Next, they
+fine-tune the model
+
+20
+00:00:33,490 --> 00:00:35,272
+using preference
+optimization to prefer
+
+21
+00:00:35,302 --> 00:00:35,852
+concise,
+
+22
+00:00:36,240 --> 00:00:37,847
+direct reasoning
+over endless
+
+23
+00:00:37,877 --> 00:00:38,402
+loops.
+
+24
+00:00:39,160 --> 00:00:40,310
+On MATH500,
+
+25
+00:00:40,760 --> 00:00:43,430
+this cut wasted tokens
+by forty eight point six
+
+26
+00:00:43,460 --> 00:00:45,235
+percent while
+keeping accuracy
+
+27
+00:00:45,322 --> 00:00:46,410
+completely intact.
+
+28
+00:00:47,164 --> 00:00:48,646
+The full paper
+is linked
+
+29
+00:00:48,676 --> 00:00:49,514
+in the description.
+
+30
+00:00:49,902 --> 00:00:51,359
+Click subscribe
+to follow
+
+31
+00:00:51,389 --> 00:00:53,046
+ExplainThisPaper
+for more simple
+
+32
+00:00:53,076 --> 00:00:55,276
+AI and machine
+learning breakdowns.

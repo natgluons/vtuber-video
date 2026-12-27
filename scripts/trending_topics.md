@@ -4,22 +4,22 @@ Curated backlog of trending AI/ML research topics for **ExplainThisPaper**.
 Every topic below can be produced as either a **45-60 second Short (portrait `1080x1920`)** or a **5-8 minute Long-Form Video (landscape `1920x1080`)**.
 Always update this file immediately after each video is finished.
 
-Next available video number: **`video_19`**
+Next available video number: **`video_20`**
 
 ---
 
 ## Next Video: Pick Your Format (2 Different Idea Options)
 
 ### Option A: Recommended for 45-60s Short (Portrait)
-**`video_19_overthinking_in_reasoning_models`**: *Why Reasoning Models "Overthink" Simple Questions*
-- **Best Format:** 45-60s Short (also expandable to a 5-8 min video exploring adaptive compute controllers and test-time budget scaling)
-- **Paper:** Adaptive compute & reasoning budget control research (e.g., *Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs*, Chen et al.)
-- **Hook:** "Why does a reasoning AI spend 800 tokens deciding what two plus three is?"
-- **Core Idea:** Long-thinking models waste latency and cost over-verifying easy prompts with redundant branches; adaptive budget controllers dynamically throttle thinking depth based on prompt difficulty.
-- **Visual Angle:** Live token counter spiraling wildly on `2 + 3 = ?` vs. adaptive throttle stopping right on the first clean solution.
+**`video_20_latent_space_reasoning_coconut`**: *Can AI Think Without Writing Words? (Continuous Latent Reasoning)*
+- **Best Format:** 45-60s Short (also expandable to a 5-8 min video exploring continuous thought tokens vs. discrete text chains)
+- **Paper:** *Training Large Language Models to Reason in a Continuous Latent Space* (Coconut, Hao et al., Meta FAIR)
+- **Hook:** "Why do AI models have to think in English words instead of raw hidden thoughts?"
+- **Core Idea:** Feeding hidden states directly back into the model lets it represent multiple reasoning paths simultaneously in continuous latent space, acting like breadth-first search instead of committing early to a single word.
+- **Visual Angle:** Linear single-path English text tokens vs. simultaneous glowing continuous latent vectors branching in parallel.
 
 ### Option B: Recommended for 5-8 min Long-Form Video (Landscape)
-**`video_19_terminal_bench_coding_agents`**: *How Researchers Actually Test Autonomous Coding Agents (Terminal-Bench)*
+**`video_20_terminal_bench_coding_agents`**: *How Researchers Actually Test Autonomous Coding Agents (Terminal-Bench)*
 - **Best Format:** 5-8 min Landscape Video (deep walkthrough of realistic CLI container evaluation, multi-file tasks, failure modes, and agent leaderboards; also condensable to a 45-60s Short)
 - **Paper:** *Terminal-Bench* & 2026 CLI coding-agent evaluation studies
 - **Hook:** "Passing a LeetCode problem does not mean an AI can survive a real Linux terminal."
@@ -37,10 +37,10 @@ Next available video number: **`video_19`**
    - **Hook:** "Why do AI agents sit idle waiting for every single API call to finish one by one?"
    - **Core Idea:** Speculatively pre-fetching likely tool calls and verifying dependencies cuts multi-step agent wall-clock latency without breaking correctness.
 
-2. **`latent_space_reasoning_coconut`**: *Can AI Think Without Writing Words? (Continuous Latent Reasoning)*
-   - **Paper:** *Training Large Language Models to Reason in a Continuous Latent Space* (Coconut, Meta FAIR)
-   - **Hook:** "Why do AI models have to think in English words instead of raw hidden states?"
-   - **Core Idea:** Passing hidden states directly back as input lets models represent multiple reasoning paths simultaneously in continuous space instead of committing early to one word.
+2. **`titans_test_time_memory`**: *Teaching AI to Memorize Surprising Facts While Reading (Titans)*
+   - **Paper:** *Titans: Learning to Memorize at Test Time* (Behrouz et al., Google Research)
+   - **Hook:** "What if an AI updated its own long-term memory while reading your prompt?"
+   - **Core Idea:** A neural long-term memory module updates weights on the fly whenever tokens are "surprising", scaling cleanly past 2 million tokens.
 
 ### For Deeper 5-8 min Landscape Videos (Multi-Step Architecture / Research Deep Dive)
 
@@ -75,3 +75,4 @@ Next available video number: **`video_19`**
 | `video_16_hidden_chain_of_thought_safety` | Long-form (Landscape) | Controllable Chains of Thought & Monitorability | [video_16_hidden_chain_of_thought_safety.md](video_16_hidden_chain_of_thought_safety.md) |
 | `video_17_diffusion_speculative_decoding` | Short | DFlash Block Diffusion Speculative Decoding | [video_17_diffusion_speculative_decoding.md](video_17_diffusion_speculative_decoding.md) |
 | `video_18_vector_policy_optimization` | Short | Vector Policy Optimization (MIT) | [video_18_vector_policy_optimization.md](video_18_vector_policy_optimization.md) |
+| `video_19_overthinking_in_reasoning_models` | Short | Overthinking of o1-Like Reasoning LLMs | [video_19_overthinking_in_reasoning_models.md](video_19_overthinking_in_reasoning_models.md) |

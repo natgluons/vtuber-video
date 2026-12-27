@@ -18,7 +18,7 @@ Other info:
 
 Why did a reasoning AI spend nine hundred and one tokens just to solve two plus three?
 
-Researchers from Tencent AI Lab and Shanghai Jiao Tong University discovered a costly quirk in reasoning models called overthinking. When they asked QwQ-32B what two plus three equals, it got five right away, yet kept second-guessing itself across thirteen redundant solutions.
+Researchers discovered a costly quirk in reasoning models called overthinking. When they asked QwQ-32B what two plus three equals, it got five right away, yet kept second-guessing itself across thirteen redundant solutions.
 
 The team solved this with First-Correct Simplification. First, they sample multiple reasoning traces and extract only the first complete, correct solution. Next, they fine-tune the model using preference optimization to prefer concise, direct reasoning over endless loops.
 
