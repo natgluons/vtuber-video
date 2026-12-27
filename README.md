@@ -11,28 +11,18 @@
 </p>
 
 <p align="center">
-  I made this to explain AI, research papers, and tech in a fun and easy-to-understand way :3
-  <br />
-  Short on time to read new AI papers? I break down the latest research and AI developments to help you keep up with the field. Support me via KoFi or Trakteer!
+  Short on time to read new AI papers? I break down the latest research and AI developments to help you keep up with the field.
+  <br>
+  Support me via KoFi or Trakteer!
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@explainthispaper">▶️ Watch & Subscribe on YouTube</a>
+  <a href="https://www.youtube.com/@explainthispaper">Watch & Subscribe on YouTube</a>
   &nbsp;•&nbsp;
-  <a href="https://ko-fi.com/explainthispaper">☕ KoFi (ko-fi.com/explainthispaper)</a>
+  <a href="https://ko-fi.com/explainthispaper">☕ KoFi</a>
   &nbsp;•&nbsp;
-  <a href="https://trakteer.id/explainthispaper">🎁 Trakteer (trakteer.id/explainthispaper)</a>
+  <a href="https://trakteer.id/explainthispaper">🎁 Trakteer</a>
 </p>
-
----
-
-## Support & Links
-
-Short on time to read new AI papers? I break down the latest research and AI developments to help you keep up with the field. Support me via KoFi or Trakteer!
-
-- **YouTube:** [youtube.com/@explainthispaper](https://www.youtube.com/@explainthispaper)
-- **KoFi:** [ko-fi.com/explainthispaper](https://ko-fi.com/explainthispaper)
-- **Trakteer:** [trakteer.id/explainthispaper](https://trakteer.id/explainthispaper)
 
 ---
 
